@@ -1,0 +1,70 @@
+srNo,english,shape_dirA_pred,shape_dirA_top1,shape_dirB_pred,shape_dirB_top1,move_dirA_pred,move_dirA_top1,move_dirB_pred,move_dirB_top1,comb_dirA_pred,comb_dirA_top1,comb_dirB_pred,comb_dirB_top1
+1,hello how are you,46,False,56,False,66,False,44,False,66,False,61,False
+3,familly is big,46,False,56,False,3,True,3,True,3,True,33,False
+5,Boy is short,44,False,44,False,66,False,56,False,66,False,56,False
+6,girl is hungry,44,False,56,False,58,False,31,False,58,False,56,False
+7,Marriage is today,46,False,58,False,6,False,29,False,58,False,66,False
+9,uncle gets fruits,46,False,66,False,76,False,66,False,66,False,66,False
+10,grandfather is sick,44,False,44,False,58,False,56,False,66,False,56,False
+11,Grand mother is going to market,46,False,56,False,66,False,44,False,58,False,56,False
+12,Grandmother will go the market,58,False,56,False,58,False,51,False,58,False,46,False
+13,grandmother had gone to market,46,False,56,False,58,False,58,False,58,False,23,False
+14,baby is cute,66,False,56,False,58,False,44,False,58,False,66,False
+15,the couple just seperated,46,False,56,False,76,False,30,False,46,False,24,False
+16,they were granted divorced,46,False,66,False,9,False,76,False,46,False,30,False
+17,which places can we go to see,46,False,56,False,3,False,44,False,46,False,66,False
+18,i came home very late,58,False,58,False,61,False,70,False,58,False,61,False
+19,this is not mywork,44,False,56,False,23,False,76,False,66,False,66,False
+20,i will let you know in a day,66,False,44,False,58,False,76,False,58,False,61,False
+21,we are going out in night,46,False,46,False,34,False,6,False,3,False,56,False
+22,This week we are having holiday,44,False,56,False,66,False,30,False,66,False,61,False
+23,christmas is a month of celebration,56,False,56,False,56,False,3,False,23,True,23,True
+24,this is not a leap year,56,False,56,False,56,False,24,True,24,True,24,True
+26,i will eat after him,44,False,66,False,58,False,75,False,66,False,56,False
+28,finish your work,66,False,56,False,44,False,44,False,44,False,58,False
+29,the temparature near furnac is hot,56,False,56,False,46,False,44,False,29,True,58,False
+30,it is veryhot here,46,False,56,False,5,False,58,False,56,False,58,False
+31,food is tastty,66,False,66,False,66,False,66,False,66,False,66,False
+32,it is cold coffee,44,False,44,False,58,False,66,False,44,False,66,False
+33,it is cold in pune,56,False,56,False,46,False,75,False,33,True,33,True
+34,pizza is not healhty food,46,False,56,False,44,False,58,False,66,False,58,False
+35,milk is good for health,46,False,56,False,40,False,76,False,56,False,69,False
+36,children like to drink milk,56,False,56,False,1,False,76,False,56,False,44,False
+37,coffee is hot,44,False,56,False,44,False,44,False,66,False,37,True
+38,curd is sweet,46,False,56,False,56,False,38,True,56,False,56,False
+39,eggs are white,56,False,56,False,58,False,44,False,66,False,56,False
+40,my bag is of blue colour,44,False,44,False,44,False,75,False,66,False,44,False
+41,the dress is in green,44,False,56,False,39,False,46,False,56,False,56,False
+44,i love black  coffee,32,False,40,False,1,False,76,False,45,False,76,False
+45,she has no money,46,False,44,False,66,False,66,False,66,False,66,False
+46,apple are nutricious,45,False,15,False,41,False,3,False,77,False,51,False
+47,cheese toppings are good,58,False,44,False,55,False,56,False,46,False,56,False
+48,he drinks too much,66,False,44,False,44,False,75,False,66,False,48,True
+49,she is born with silver spoon,44,False,58,False,58,False,44,False,58,False,56,False
+50,i eat fruits with fork,66,False,56,False,58,False,44,False,44,False,56,False
+51,cup is of white colour,44,False,56,False,33,False,44,False,56,False,66,False
+52,cereals have protein,46,False,56,False,46,False,3,False,56,False,52,True
+54,cookies are stale,44,False,44,False,3,False,3,False,46,False,66,False
+55,cookies are fresh,44,False,56,False,58,False,44,False,58,False,56,False
+56,clothes are old,51,False,12,False,5,False,38,False,5,False,38,False
+57,shirt is white,66,False,56,False,58,False,61,False,58,False,58,False
+58,pants are old,50,False,12,False,30,False,12,False,5,False,12,False
+59,socks are torn,46,False,58,False,33,False,70,False,58,False,58,False
+60,shoes are dirty,58,False,56,False,66,False,44,False,66,False,56,False
+61,Health is important,66,False,44,False,1,False,66,False,66,False,44,False
+62,wash your hands,3,False,56,False,33,False,44,False,56,False,58,False
+63,i have to give her ten rupees,66,False,56,False,58,False,6,False,66,False,66,False
+65,coins are too many,66,False,56,False,44,False,58,False,66,False,81,False
+66,what is thecost of tickets,9,False,57,False,31,False,76,False,9,False,31,False
+67,i have five paisa,66,False,56,False,58,False,66,False,58,False,66,False
+68,there are many animals in zoo,46,False,46,False,56,False,30,False,3,False,33,False
+69,Cat is apet animal,46,False,56,False,81,False,17,False,56,False,69,True
+70,dog is a pet animal,46,False,46,False,33,False,44,False,3,False,44,False
+71,birds fly in sky,46,False,71,True,71,True,71,True,71,True,71,True
+72,i go to bathroom,44,False,56,False,58,False,44,False,58,False,66,False
+73,i brush  my teeth,44,False,44,False,58,False,66,False,66,False,66,False
+75,sleep well,3,False,46,False,33,False,33,False,33,False,75,True
+76,he will comb his hair,44,False,44,False,44,False,75,False,44,False,44,False
+77,there is sun light in room,56,False,56,False,76,False,3,False,66,False,46,False
+80,clean the floor,3,False,56,False,5,False,73,False,3,False,33,False
+81,this is a wooden comb,66,False,56,False,44,False,44,False,44,False,1,False

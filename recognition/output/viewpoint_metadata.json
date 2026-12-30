@@ -1,0 +1,2722 @@
+{
+  "summary": {
+    "totalUniqueVideos": 147,
+    "matchesDatasetJsonExact": true,
+    "frontVideos": 73,
+    "sideVideos": 74,
+    "unknownVideos": 0,
+    "confidenceCounts": {
+      "high": 30,
+      "medium": 117,
+      "low": 0
+    },
+    "totalSentenceClasses": 78,
+    "completeFrontAndSideClasses": 69,
+    "swappedTakeOrderClasses": [
+      44,
+      46,
+      56,
+      58,
+      66
+    ],
+    "singleRecordingFrontOnlyClasses": [
+      {
+        "srNo": 2,
+        "recordingId": "sr002_take1",
+        "sourceFilename": "2 Home welcome.mp4"
+      },
+      {
+        "srNo": 25,
+        "recordingId": "sr025_take1",
+        "sourceFilename": "25 raju first come tanu after.mp4"
+      },
+      {
+        "srNo": 74,
+        "recordingId": "sr074_take1",
+        "sourceFilename": "74 her teeth broke.mp4"
+      },
+      {
+        "srNo": 79,
+        "recordingId": "sr079_take1",
+        "sourceFilename": "79 your Teeth clean 2.mp4"
+      }
+    ],
+    "singleRecordingSideOnlyClasses": [
+      {
+        "srNo": 4,
+        "recordingId": "sr004_take1",
+        "sourceFilename": "4 mother food cook- Copy.mp4"
+      },
+      {
+        "srNo": 8,
+        "recordingId": "sr008_take1",
+        "sourceFilename": "8 aunty plants water(2).mp4"
+      },
+      {
+        "srNo": 43,
+        "recordingId": "sr043_take1",
+        "sourceFilename": "43 eyescolor black.mp4"
+      },
+      {
+        "srNo": 53,
+        "recordingId": "sr053_take1",
+        "sourceFilename": "53 water cold.mp4"
+      },
+      {
+        "srNo": 64,
+        "recordingId": "sr064_take1",
+        "sourceFilename": "64 Money american use dollars.mp4"
+      }
+    ],
+    "otherExceptions": [],
+    "webcamReferenceRecommendation": "Filter entries where viewpoint == \"front\" (73 videos covering 73 of 78 sentence classes; 5 classes [4, 8, 43, 53, 64] currently have side-view recordings only)."
+  },
+  "videos": [
+    {
+      "srNo": 1,
+      "sourceFilename": "1 hello you how.mp4",
+      "recordingId": "sr001_take1",
+      "takeIndex": 1,
+      "viewpoint": "front",
+      "confidence": "high",
+      "reason": "Visually confirmed front-facing view; hands separated (median L_x=0.655, R_x=0.432, gap=0.222).",
+      "visuallyVerified": true,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.6546,
+        "medianRightWristX": 0.4321,
+        "medianWristGapX": 0.2225,
+        "twoHandFramePercent": 53.76
+      }
+    },
+    {
+      "srNo": 1,
+      "sourceFilename": "1 hello you how 2.mp4",
+      "recordingId": "sr001_take2",
+      "takeIndex": 2,
+      "viewpoint": "side",
+      "confidence": "high",
+      "reason": "Visually confirmed ~90-degree right-facing side view; hands overlap horizontally (median L_x=0.574, R_x=0.583, gap=-0.009).",
+      "visuallyVerified": true,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.5738,
+        "medianRightWristX": 0.5826,
+        "medianWristGapX": -0.0088,
+        "twoHandFramePercent": 9.8
+      }
+    },
+    {
+      "srNo": 2,
+      "sourceFilename": "2 Home welcome.mp4",
+      "recordingId": "sr002_take1",
+      "takeIndex": 1,
+      "viewpoint": "front",
+      "confidence": "high",
+      "reason": "Visually confirmed front-facing view; hands separated (median L_x=0.566, R_x=0.372, gap=0.194).",
+      "visuallyVerified": true,
+      "isSingleRecordingClass": true,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.5658,
+        "medianRightWristX": 0.3722,
+        "medianWristGapX": 0.1936,
+        "twoHandFramePercent": 64.91
+      }
+    },
+    {
+      "srNo": 3,
+      "sourceFilename": "3 family big.mp4",
+      "recordingId": "sr003_take1",
+      "takeIndex": 1,
+      "viewpoint": "front",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates front-facing view (median L_x=0.564, R_x=0.413, gap=0.151, 2-hand=63.6%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.564,
+        "medianRightWristX": 0.4128,
+        "medianWristGapX": 0.1512,
+        "twoHandFramePercent": 63.64
+      }
+    },
+    {
+      "srNo": 3,
+      "sourceFilename": "3 family big(2).mp4",
+      "recordingId": "sr003_take2",
+      "takeIndex": 2,
+      "viewpoint": "side",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates ~90-degree side profile view (median L_x=0.586, R_x=0.599, gap=-0.013, 2-hand=13.2%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.5864,
+        "medianRightWristX": 0.5991,
+        "medianWristGapX": -0.0126,
+        "twoHandFramePercent": 13.18
+      }
+    },
+    {
+      "srNo": 4,
+      "sourceFilename": "4 mother food cook- Copy.mp4",
+      "recordingId": "sr004_take1",
+      "takeIndex": 1,
+      "viewpoint": "side",
+      "confidence": "high",
+      "reason": "Visually confirmed ~90-degree right-facing side view; hands overlap horizontally (median L_x=0.575, R_x=0.565, gap=0.010).",
+      "visuallyVerified": true,
+      "isSingleRecordingClass": true,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.5751,
+        "medianRightWristX": 0.5651,
+        "medianWristGapX": 0.01,
+        "twoHandFramePercent": 68.71
+      }
+    },
+    {
+      "srNo": 5,
+      "sourceFilename": "5 boy short.mp4",
+      "recordingId": "sr005_take1",
+      "takeIndex": 1,
+      "viewpoint": "front",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates front-facing view (median L_x=0.566, R_x=0.322, gap=0.243, 2-hand=75.7%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.5657,
+        "medianRightWristX": 0.3222,
+        "medianWristGapX": 0.2435,
+        "twoHandFramePercent": 75.71
+      }
+    },
+    {
+      "srNo": 5,
+      "sourceFilename": "5 boy short(2).mp4",
+      "recordingId": "sr005_take2",
+      "takeIndex": 2,
+      "viewpoint": "side",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates ~90-degree side profile view (median L_x=0.587, R_x=0.595, gap=-0.009, 2-hand=67.2%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.5867,
+        "medianRightWristX": 0.5954,
+        "medianWristGapX": -0.0087,
+        "twoHandFramePercent": 67.23
+      }
+    },
+    {
+      "srNo": 6,
+      "sourceFilename": "6 girl hungry.mp4",
+      "recordingId": "sr006_take1",
+      "takeIndex": 1,
+      "viewpoint": "front",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates front-facing view (median L_x=0.626, R_x=0.403, gap=0.223, 2-hand=70.4%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.6259,
+        "medianRightWristX": 0.4031,
+        "medianWristGapX": 0.2228,
+        "twoHandFramePercent": 70.37
+      }
+    },
+    {
+      "srNo": 6,
+      "sourceFilename": "6 girl hungry(2).mp4",
+      "recordingId": "sr006_take2",
+      "takeIndex": 2,
+      "viewpoint": "side",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates ~90-degree side profile view (median L_x=0.617, R_x=0.640, gap=-0.023, 2-hand=41.7%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.6171,
+        "medianRightWristX": 0.6404,
+        "medianWristGapX": -0.0233,
+        "twoHandFramePercent": 41.67
+      }
+    },
+    {
+      "srNo": 7,
+      "sourceFilename": "7 marraige today.mp4",
+      "recordingId": "sr007_take1",
+      "takeIndex": 1,
+      "viewpoint": "front",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates front-facing view (median L_x=0.592, R_x=0.385, gap=0.207, 2-hand=77.2%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.5923,
+        "medianRightWristX": 0.385,
+        "medianWristGapX": 0.2073,
+        "twoHandFramePercent": 77.24
+      }
+    },
+    {
+      "srNo": 7,
+      "sourceFilename": "7 marraige today(2).mp4",
+      "recordingId": "sr007_take2",
+      "takeIndex": 2,
+      "viewpoint": "side",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates ~90-degree side profile view (median L_x=0.605, R_x=0.632, gap=-0.027, 2-hand=31.0%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.6048,
+        "medianRightWristX": 0.632,
+        "medianWristGapX": -0.0272,
+        "twoHandFramePercent": 31.01
+      }
+    },
+    {
+      "srNo": 8,
+      "sourceFilename": "8 aunty plants water(2).mp4",
+      "recordingId": "sr008_take1",
+      "takeIndex": 1,
+      "viewpoint": "side",
+      "confidence": "high",
+      "reason": "Visually confirmed ~90-degree right-facing side view; hands overlap horizontally (median L_x=0.614, R_x=0.645, gap=-0.030).",
+      "visuallyVerified": true,
+      "isSingleRecordingClass": true,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.6143,
+        "medianRightWristX": 0.6447,
+        "medianWristGapX": -0.0304,
+        "twoHandFramePercent": 57.21
+      }
+    },
+    {
+      "srNo": 9,
+      "sourceFilename": "9 uncle friuts get.mp4",
+      "recordingId": "sr009_take1",
+      "takeIndex": 1,
+      "viewpoint": "front",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates front-facing view (median L_x=0.596, R_x=0.416, gap=0.181, 2-hand=80.6%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.5963,
+        "medianRightWristX": 0.4156,
+        "medianWristGapX": 0.1807,
+        "twoHandFramePercent": 80.61
+      }
+    },
+    {
+      "srNo": 9,
+      "sourceFilename": "9 uncle friuts get(2).mp4",
+      "recordingId": "sr009_take2",
+      "takeIndex": 2,
+      "viewpoint": "side",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates ~90-degree side profile view (median L_x=0.613, R_x=0.620, gap=-0.007, 2-hand=76.3%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.6134,
+        "medianRightWristX": 0.6203,
+        "medianWristGapX": -0.0069,
+        "twoHandFramePercent": 76.28
+      }
+    },
+    {
+      "srNo": 10,
+      "sourceFilename": "10 granfather sick.mp4",
+      "recordingId": "sr010_take1",
+      "takeIndex": 1,
+      "viewpoint": "front",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates front-facing view (median L_x=0.613, R_x=0.423, gap=0.190, 2-hand=68.3%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.613,
+        "medianRightWristX": 0.4235,
+        "medianWristGapX": 0.1895,
+        "twoHandFramePercent": 68.29
+      }
+    },
+    {
+      "srNo": 10,
+      "sourceFilename": "10 granfather sick(2).mp4",
+      "recordingId": "sr010_take2",
+      "takeIndex": 2,
+      "viewpoint": "side",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates ~90-degree side profile view (median L_x=0.611, R_x=0.594, gap=0.017, 2-hand=38.3%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.6112,
+        "medianRightWristX": 0.5943,
+        "medianWristGapX": 0.0168,
+        "twoHandFramePercent": 38.27
+      }
+    },
+    {
+      "srNo": 11,
+      "sourceFilename": "11 grand mother market go.mp4",
+      "recordingId": "sr011_take1",
+      "takeIndex": 1,
+      "viewpoint": "front",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates front-facing view (median L_x=0.591, R_x=0.416, gap=0.175, 2-hand=63.5%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.5911,
+        "medianRightWristX": 0.4163,
+        "medianWristGapX": 0.1749,
+        "twoHandFramePercent": 63.47
+      }
+    },
+    {
+      "srNo": 11,
+      "sourceFilename": "11 grand mother market go(2).mp4",
+      "recordingId": "sr011_take2",
+      "takeIndex": 2,
+      "viewpoint": "side",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates ~90-degree side profile view (median L_x=0.587, R_x=0.590, gap=-0.003, 2-hand=37.2%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.587,
+        "medianRightWristX": 0.5897,
+        "medianWristGapX": -0.0026,
+        "twoHandFramePercent": 37.2
+      }
+    },
+    {
+      "srNo": 12,
+      "sourceFilename": "12 grandmother market go will.mp4",
+      "recordingId": "sr012_take1",
+      "takeIndex": 1,
+      "viewpoint": "front",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates front-facing view (median L_x=0.586, R_x=0.403, gap=0.184, 2-hand=86.8%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.5862,
+        "medianRightWristX": 0.4025,
+        "medianWristGapX": 0.1837,
+        "twoHandFramePercent": 86.77
+      }
+    },
+    {
+      "srNo": 12,
+      "sourceFilename": "12 grandmother market go will(2).mp4",
+      "recordingId": "sr012_take2",
+      "takeIndex": 2,
+      "viewpoint": "side",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates ~90-degree side profile view (median L_x=0.575, R_x=0.586, gap=-0.011, 2-hand=28.5%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.5752,
+        "medianRightWristX": 0.586,
+        "medianWristGapX": -0.0108,
+        "twoHandFramePercent": 28.52
+      }
+    },
+    {
+      "srNo": 13,
+      "sourceFilename": "13 before grand mother market go finish.mp4",
+      "recordingId": "sr013_take1",
+      "takeIndex": 1,
+      "viewpoint": "front",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates front-facing view (median L_x=0.598, R_x=0.414, gap=0.184, 2-hand=77.6%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.5984,
+        "medianRightWristX": 0.4143,
+        "medianWristGapX": 0.1841,
+        "twoHandFramePercent": 77.62
+      }
+    },
+    {
+      "srNo": 13,
+      "sourceFilename": "13 before grand mother market go finish(2).mp4",
+      "recordingId": "sr013_take2",
+      "takeIndex": 2,
+      "viewpoint": "side",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates ~90-degree side profile view (median L_x=0.584, R_x=0.562, gap=0.022, 2-hand=41.6%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.5844,
+        "medianRightWristX": 0.5623,
+        "medianWristGapX": 0.0221,
+        "twoHandFramePercent": 41.56
+      }
+    },
+    {
+      "srNo": 14,
+      "sourceFilename": "14 baby cute.mp4",
+      "recordingId": "sr014_take1",
+      "takeIndex": 1,
+      "viewpoint": "front",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates front-facing view (median L_x=0.548, R_x=0.407, gap=0.141, 2-hand=53.3%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.5484,
+        "medianRightWristX": 0.4074,
+        "medianWristGapX": 0.141,
+        "twoHandFramePercent": 53.33
+      }
+    },
+    {
+      "srNo": 14,
+      "sourceFilename": "14 baby cute(2).mp4",
+      "recordingId": "sr014_take2",
+      "takeIndex": 2,
+      "viewpoint": "side",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates ~90-degree side profile view (median L_x=0.588, R_x=0.576, gap=0.011, 2-hand=40.0%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.5877,
+        "medianRightWristX": 0.5763,
+        "medianWristGapX": 0.0114,
+        "twoHandFramePercent": 40.0
+      }
+    },
+    {
+      "srNo": 15,
+      "sourceFilename": "15 both just seperate.mp4",
+      "recordingId": "sr015_take1",
+      "takeIndex": 1,
+      "viewpoint": "front",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates front-facing view (median L_x=0.590, R_x=0.417, gap=0.173, 2-hand=76.4%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.5897,
+        "medianRightWristX": 0.4168,
+        "medianWristGapX": 0.1729,
+        "twoHandFramePercent": 76.36
+      }
+    },
+    {
+      "srNo": 15,
+      "sourceFilename": "15 both just seperate(2).mp4",
+      "recordingId": "sr015_take2",
+      "takeIndex": 2,
+      "viewpoint": "side",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates ~90-degree side profile view (median L_x=0.580, R_x=0.605, gap=-0.025, 2-hand=25.5%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.5799,
+        "medianRightWristX": 0.6053,
+        "medianWristGapX": -0.0254,
+        "twoHandFramePercent": 25.45
+      }
+    },
+    {
+      "srNo": 16,
+      "sourceFilename": "16 they apply divorce.mp4",
+      "recordingId": "sr016_take1",
+      "takeIndex": 1,
+      "viewpoint": "front",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates front-facing view (median L_x=0.578, R_x=0.406, gap=0.171, 2-hand=72.5%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.5776,
+        "medianRightWristX": 0.4063,
+        "medianWristGapX": 0.1713,
+        "twoHandFramePercent": 72.55
+      }
+    },
+    {
+      "srNo": 16,
+      "sourceFilename": "16 they apply divorce(2).mp4",
+      "recordingId": "sr016_take2",
+      "takeIndex": 2,
+      "viewpoint": "side",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates ~90-degree side profile view (median L_x=0.595, R_x=0.638, gap=-0.043, 2-hand=28.2%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.5951,
+        "medianRightWristX": 0.6376,
+        "medianWristGapX": -0.0425,
+        "twoHandFramePercent": 28.21
+      }
+    },
+    {
+      "srNo": 17,
+      "sourceFilename": "17 we place see go which.mp4",
+      "recordingId": "sr017_take1",
+      "takeIndex": 1,
+      "viewpoint": "front",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates front-facing view (median L_x=0.567, R_x=0.371, gap=0.196, 2-hand=75.6%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.5665,
+        "medianRightWristX": 0.3706,
+        "medianWristGapX": 0.1959,
+        "twoHandFramePercent": 75.62
+      }
+    },
+    {
+      "srNo": 17,
+      "sourceFilename": "17 we place see go which(2).mp4",
+      "recordingId": "sr017_take2",
+      "takeIndex": 2,
+      "viewpoint": "side",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates ~90-degree side profile view (median L_x=0.595, R_x=0.588, gap=0.008, 2-hand=51.1%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.5954,
+        "medianRightWristX": 0.5879,
+        "medianWristGapX": 0.0075,
+        "twoHandFramePercent": 51.11
+      }
+    },
+    {
+      "srNo": 18,
+      "sourceFilename": "18 i home reach very late.mp4",
+      "recordingId": "sr018_take1",
+      "takeIndex": 1,
+      "viewpoint": "front",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates front-facing view (median L_x=0.585, R_x=0.423, gap=0.162, 2-hand=64.0%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.5849,
+        "medianRightWristX": 0.4232,
+        "medianWristGapX": 0.1617,
+        "twoHandFramePercent": 63.98
+      }
+    },
+    {
+      "srNo": 18,
+      "sourceFilename": "18 i home reach very late(2).mp4",
+      "recordingId": "sr018_take2",
+      "takeIndex": 2,
+      "viewpoint": "side",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates ~90-degree side profile view (median L_x=0.654, R_x=0.591, gap=0.063, 2-hand=41.1%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.6542,
+        "medianRightWristX": 0.591,
+        "medianWristGapX": 0.0631,
+        "twoHandFramePercent": 41.15
+      }
+    },
+    {
+      "srNo": 19,
+      "sourceFilename": "19 this work my not.mp4",
+      "recordingId": "sr019_take1",
+      "takeIndex": 1,
+      "viewpoint": "front",
+      "confidence": "high",
+      "reason": "Visually confirmed front-facing view; hands separated (median L_x=0.588, R_x=0.458, gap=0.130).",
+      "visuallyVerified": true,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.588,
+        "medianRightWristX": 0.4582,
+        "medianWristGapX": 0.1298,
+        "twoHandFramePercent": 77.56
+      }
+    },
+    {
+      "srNo": 19,
+      "sourceFilename": "19 this work my not(2).mp4",
+      "recordingId": "sr019_take2",
+      "takeIndex": 2,
+      "viewpoint": "side",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates ~90-degree side profile view (median L_x=0.613, R_x=0.592, gap=0.021, 2-hand=70.1%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.613,
+        "medianRightWristX": 0.5923,
+        "medianWristGapX": 0.0207,
+        "twoHandFramePercent": 70.06
+      }
+    },
+    {
+      "srNo": 20,
+      "sourceFilename": "20 this day i inform you.mp4",
+      "recordingId": "sr020_take1",
+      "takeIndex": 1,
+      "viewpoint": "front",
+      "confidence": "high",
+      "reason": "Visually confirmed front-facing view; hands separated (median L_x=0.558, R_x=0.442, gap=0.116).",
+      "visuallyVerified": true,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.5581,
+        "medianRightWristX": 0.4422,
+        "medianWristGapX": 0.1159,
+        "twoHandFramePercent": 62.5
+      }
+    },
+    {
+      "srNo": 20,
+      "sourceFilename": "20 this day i inform you(2).mp4",
+      "recordingId": "sr020_take2",
+      "takeIndex": 2,
+      "viewpoint": "side",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates ~90-degree side profile view (median L_x=0.590, R_x=0.591, gap=-0.001, 2-hand=36.2%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.5901,
+        "medianRightWristX": 0.5913,
+        "medianWristGapX": -0.0011,
+        "twoHandFramePercent": 36.17
+      }
+    },
+    {
+      "srNo": 21,
+      "sourceFilename": "21 we night go out.mp4",
+      "recordingId": "sr021_take1",
+      "takeIndex": 1,
+      "viewpoint": "front",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates front-facing view (median L_x=0.580, R_x=0.388, gap=0.192, 2-hand=67.3%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.5801,
+        "medianRightWristX": 0.3878,
+        "medianWristGapX": 0.1923,
+        "twoHandFramePercent": 67.32
+      }
+    },
+    {
+      "srNo": 21,
+      "sourceFilename": "21 we night go out(2).mp4",
+      "recordingId": "sr021_take2",
+      "takeIndex": 2,
+      "viewpoint": "side",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates ~90-degree side profile view (median L_x=0.613, R_x=0.576, gap=0.038, 2-hand=57.6%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.6132,
+        "medianRightWristX": 0.5756,
+        "medianWristGapX": 0.0376,
+        "twoHandFramePercent": 57.58
+      }
+    },
+    {
+      "srNo": 22,
+      "sourceFilename": "22 we this week holiday.mp4",
+      "recordingId": "sr022_take1",
+      "takeIndex": 1,
+      "viewpoint": "front",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates front-facing view (median L_x=0.575, R_x=0.418, gap=0.157, 2-hand=77.6%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.575,
+        "medianRightWristX": 0.4183,
+        "medianWristGapX": 0.1567,
+        "twoHandFramePercent": 77.59
+      }
+    },
+    {
+      "srNo": 22,
+      "sourceFilename": "22 we this week holiday(2).mp4",
+      "recordingId": "sr022_take2",
+      "takeIndex": 2,
+      "viewpoint": "side",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates ~90-degree side profile view (median L_x=0.578, R_x=0.587, gap=-0.009, 2-hand=61.5%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.578,
+        "medianRightWristX": 0.5874,
+        "medianWristGapX": -0.0094,
+        "twoHandFramePercent": 61.49
+      }
+    },
+    {
+      "srNo": 23,
+      "sourceFilename": "23 christmas month celebration.mp4",
+      "recordingId": "sr023_take1",
+      "takeIndex": 1,
+      "viewpoint": "front",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates front-facing view (median L_x=0.554, R_x=0.402, gap=0.152, 2-hand=85.8%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.5537,
+        "medianRightWristX": 0.4019,
+        "medianWristGapX": 0.1517,
+        "twoHandFramePercent": 85.78
+      }
+    },
+    {
+      "srNo": 23,
+      "sourceFilename": "23 christmas month celebration(2).mp4",
+      "recordingId": "sr023_take2",
+      "takeIndex": 2,
+      "viewpoint": "side",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates ~90-degree side profile view (median L_x=0.588, R_x=0.576, gap=0.013, 2-hand=62.1%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.5885,
+        "medianRightWristX": 0.5755,
+        "medianWristGapX": 0.013,
+        "twoHandFramePercent": 62.14
+      }
+    },
+    {
+      "srNo": 24,
+      "sourceFilename": "24 this year feb 29 date leap not.mp4",
+      "recordingId": "sr024_take1",
+      "takeIndex": 1,
+      "viewpoint": "front",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates front-facing view (median L_x=0.602, R_x=0.415, gap=0.187, 2-hand=84.7%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.602,
+        "medianRightWristX": 0.415,
+        "medianWristGapX": 0.1869,
+        "twoHandFramePercent": 84.67
+      }
+    },
+    {
+      "srNo": 24,
+      "sourceFilename": "24 this year feb 29 date leap not(2).mp4",
+      "recordingId": "sr024_take2",
+      "takeIndex": 2,
+      "viewpoint": "side",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates ~90-degree side profile view (median L_x=0.665, R_x=0.617, gap=0.048, 2-hand=44.3%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.6653,
+        "medianRightWristX": 0.617,
+        "medianWristGapX": 0.0483,
+        "twoHandFramePercent": 44.33
+      }
+    },
+    {
+      "srNo": 25,
+      "sourceFilename": "25 raju first come tanu after.mp4",
+      "recordingId": "sr025_take1",
+      "takeIndex": 1,
+      "viewpoint": "front",
+      "confidence": "high",
+      "reason": "Visually confirmed front-facing view; hands separated (median L_x=0.624, R_x=0.452, gap=0.173).",
+      "visuallyVerified": true,
+      "isSingleRecordingClass": true,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.6241,
+        "medianRightWristX": 0.4516,
+        "medianWristGapX": 0.1726,
+        "twoHandFramePercent": 82.59
+      }
+    },
+    {
+      "srNo": 26,
+      "sourceFilename": "26 first him eat after i eat.mp4",
+      "recordingId": "sr026_take1",
+      "takeIndex": 1,
+      "viewpoint": "front",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates front-facing view (median L_x=0.577, R_x=0.405, gap=0.172, 2-hand=85.8%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.5775,
+        "medianRightWristX": 0.4051,
+        "medianWristGapX": 0.1723,
+        "twoHandFramePercent": 85.83
+      }
+    },
+    {
+      "srNo": 26,
+      "sourceFilename": "26 first him eat after i eat(2).mp4",
+      "recordingId": "sr026_take2",
+      "takeIndex": 2,
+      "viewpoint": "side",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates ~90-degree side profile view (median L_x=0.614, R_x=0.587, gap=0.028, 2-hand=50.9%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.6142,
+        "medianRightWristX": 0.5866,
+        "medianWristGapX": 0.0276,
+        "twoHandFramePercent": 50.85
+      }
+    },
+    {
+      "srNo": 28,
+      "sourceFilename": "28 you work finish.mp4",
+      "recordingId": "sr028_take1",
+      "takeIndex": 1,
+      "viewpoint": "front",
+      "confidence": "high",
+      "reason": "Visually confirmed front-facing view; hands separated (median L_x=0.612, R_x=0.458, gap=0.153).",
+      "visuallyVerified": true,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.6116,
+        "medianRightWristX": 0.4584,
+        "medianWristGapX": 0.1532,
+        "twoHandFramePercent": 54.72
+      }
+    },
+    {
+      "srNo": 28,
+      "sourceFilename": "28 you work finish(2).mp4",
+      "recordingId": "sr028_take2",
+      "takeIndex": 2,
+      "viewpoint": "side",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates ~90-degree side profile view (median L_x=0.605, R_x=0.586, gap=0.019, 2-hand=42.0%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.6052,
+        "medianRightWristX": 0.5864,
+        "medianWristGapX": 0.0188,
+        "twoHandFramePercent": 42.03
+      }
+    },
+    {
+      "srNo": 29,
+      "sourceFilename": "29 furnac machine near teamrature hot.mp4",
+      "recordingId": "sr029_take1",
+      "takeIndex": 1,
+      "viewpoint": "front",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates front-facing view (median L_x=0.605, R_x=0.419, gap=0.186, 2-hand=72.4%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.6047,
+        "medianRightWristX": 0.419,
+        "medianWristGapX": 0.1857,
+        "twoHandFramePercent": 72.38
+      }
+    },
+    {
+      "srNo": 29,
+      "sourceFilename": "29 furnac machine near teamrature hot(2).mp4",
+      "recordingId": "sr029_take2",
+      "takeIndex": 2,
+      "viewpoint": "side",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates ~90-degree side profile view (median L_x=0.630, R_x=0.617, gap=0.013, 2-hand=30.2%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.6297,
+        "medianRightWristX": 0.6172,
+        "medianWristGapX": 0.0125,
+        "twoHandFramePercent": 30.19
+      }
+    },
+    {
+      "srNo": 30,
+      "sourceFilename": "30 hot very here.mp4",
+      "recordingId": "sr030_take1",
+      "takeIndex": 1,
+      "viewpoint": "front",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates front-facing view (median L_x=0.611, R_x=0.450, gap=0.161, 2-hand=68.0%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.6107,
+        "medianRightWristX": 0.4497,
+        "medianWristGapX": 0.161,
+        "twoHandFramePercent": 67.97
+      }
+    },
+    {
+      "srNo": 30,
+      "sourceFilename": "30 hot very here(2).mp4",
+      "recordingId": "sr030_take2",
+      "takeIndex": 2,
+      "viewpoint": "side",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates ~90-degree side profile view (median L_x=0.595, R_x=0.582, gap=0.013, 2-hand=40.5%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.5952,
+        "medianRightWristX": 0.5824,
+        "medianWristGapX": 0.0128,
+        "twoHandFramePercent": 40.48
+      }
+    },
+    {
+      "srNo": 31,
+      "sourceFilename": "31 food taste good.mp4",
+      "recordingId": "sr031_take1",
+      "takeIndex": 1,
+      "viewpoint": "front",
+      "confidence": "high",
+      "reason": "Visually confirmed front-facing view; hands separated (median L_x=0.619, R_x=0.452, gap=0.167).",
+      "visuallyVerified": true,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.6192,
+        "medianRightWristX": 0.4522,
+        "medianWristGapX": 0.167,
+        "twoHandFramePercent": 73.91
+      }
+    },
+    {
+      "srNo": 31,
+      "sourceFilename": "31 food taste good(2).mp4",
+      "recordingId": "sr031_take2",
+      "takeIndex": 2,
+      "viewpoint": "side",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates ~90-degree side profile view (median L_x=0.622, R_x=0.614, gap=0.008, 2-hand=70.8%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.6218,
+        "medianRightWristX": 0.6137,
+        "medianWristGapX": 0.0081,
+        "twoHandFramePercent": 70.83
+      }
+    },
+    {
+      "srNo": 32,
+      "sourceFilename": "32 it cold coffee.mp4",
+      "recordingId": "sr032_take1",
+      "takeIndex": 1,
+      "viewpoint": "front",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates front-facing view (median L_x=0.568, R_x=0.404, gap=0.164, 2-hand=77.1%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.5682,
+        "medianRightWristX": 0.4042,
+        "medianWristGapX": 0.164,
+        "twoHandFramePercent": 77.12
+      }
+    },
+    {
+      "srNo": 32,
+      "sourceFilename": "32 it cold coffee(2).mp4",
+      "recordingId": "sr032_take2",
+      "takeIndex": 2,
+      "viewpoint": "side",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates ~90-degree side profile view (median L_x=0.606, R_x=0.572, gap=0.035, 2-hand=69.2%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.6062,
+        "medianRightWristX": 0.5716,
+        "medianWristGapX": 0.0346,
+        "twoHandFramePercent": 69.18
+      }
+    },
+    {
+      "srNo": 33,
+      "sourceFilename": "33 pune cold.mp4",
+      "recordingId": "sr033_take1",
+      "takeIndex": 1,
+      "viewpoint": "front",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates front-facing view (median L_x=0.566, R_x=0.393, gap=0.173, 2-hand=71.7%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.5664,
+        "medianRightWristX": 0.3931,
+        "medianWristGapX": 0.1734,
+        "twoHandFramePercent": 71.74
+      }
+    },
+    {
+      "srNo": 33,
+      "sourceFilename": "33 pune cold(2).mp4",
+      "recordingId": "sr033_take2",
+      "takeIndex": 2,
+      "viewpoint": "side",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates ~90-degree side profile view (median L_x=0.617, R_x=0.603, gap=0.014, 2-hand=37.5%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.6174,
+        "medianRightWristX": 0.6032,
+        "medianWristGapX": 0.0142,
+        "twoHandFramePercent": 37.5
+      }
+    },
+    {
+      "srNo": 34,
+      "sourceFilename": "34 pizza food healthy not.mp4",
+      "recordingId": "sr034_take1",
+      "takeIndex": 1,
+      "viewpoint": "front",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates front-facing view (median L_x=0.592, R_x=0.406, gap=0.186, 2-hand=68.0%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.5918,
+        "medianRightWristX": 0.406,
+        "medianWristGapX": 0.1858,
+        "twoHandFramePercent": 68.02
+      }
+    },
+    {
+      "srNo": 34,
+      "sourceFilename": "34 pizza food healthy not(2).mp4",
+      "recordingId": "sr034_take2",
+      "takeIndex": 2,
+      "viewpoint": "side",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates ~90-degree side profile view (median L_x=0.613, R_x=0.575, gap=0.039, 2-hand=46.8%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.6133,
+        "medianRightWristX": 0.5745,
+        "medianWristGapX": 0.0388,
+        "twoHandFramePercent": 46.75
+      }
+    },
+    {
+      "srNo": 35,
+      "sourceFilename": "35 milk health good.mp4",
+      "recordingId": "sr035_take1",
+      "takeIndex": 1,
+      "viewpoint": "front",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates front-facing view (median L_x=0.593, R_x=0.382, gap=0.211, 2-hand=55.8%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.5933,
+        "medianRightWristX": 0.3824,
+        "medianWristGapX": 0.2109,
+        "twoHandFramePercent": 55.76
+      }
+    },
+    {
+      "srNo": 35,
+      "sourceFilename": "35 milk health good(2).mp4",
+      "recordingId": "sr035_take2",
+      "takeIndex": 2,
+      "viewpoint": "side",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates ~90-degree side profile view (median L_x=0.605, R_x=0.583, gap=0.022, 2-hand=33.3%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.6053,
+        "medianRightWristX": 0.583,
+        "medianWristGapX": 0.0223,
+        "twoHandFramePercent": 33.33
+      }
+    },
+    {
+      "srNo": 36,
+      "sourceFilename": "36 children milk drink like.mp4",
+      "recordingId": "sr036_take1",
+      "takeIndex": 1,
+      "viewpoint": "front",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates front-facing view (median L_x=0.597, R_x=0.446, gap=0.151, 2-hand=65.7%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.5967,
+        "medianRightWristX": 0.4457,
+        "medianWristGapX": 0.1509,
+        "twoHandFramePercent": 65.67
+      }
+    },
+    {
+      "srNo": 36,
+      "sourceFilename": "36 children milk drink like(2).mp4",
+      "recordingId": "sr036_take2",
+      "takeIndex": 2,
+      "viewpoint": "side",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates ~90-degree side profile view (median L_x=0.626, R_x=0.608, gap=0.019, 2-hand=52.6%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.6263,
+        "medianRightWristX": 0.6078,
+        "medianWristGapX": 0.0185,
+        "twoHandFramePercent": 52.6
+      }
+    },
+    {
+      "srNo": 37,
+      "sourceFilename": "37 coffee hot.mp4",
+      "recordingId": "sr037_take1",
+      "takeIndex": 1,
+      "viewpoint": "front",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates front-facing view (median L_x=0.591, R_x=0.414, gap=0.177, 2-hand=69.0%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.5907,
+        "medianRightWristX": 0.414,
+        "medianWristGapX": 0.1767,
+        "twoHandFramePercent": 69.05
+      }
+    },
+    {
+      "srNo": 37,
+      "sourceFilename": "37 coffee hot(2).mp4",
+      "recordingId": "sr037_take2",
+      "takeIndex": 2,
+      "viewpoint": "side",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates ~90-degree side profile view (median L_x=0.629, R_x=0.615, gap=0.014, 2-hand=38.2%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.6294,
+        "medianRightWristX": 0.6151,
+        "medianWristGapX": 0.0144,
+        "twoHandFramePercent": 38.19
+      }
+    },
+    {
+      "srNo": 38,
+      "sourceFilename": "38 curd sweet.mp4",
+      "recordingId": "sr038_take1",
+      "takeIndex": 1,
+      "viewpoint": "front",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates front-facing view (median L_x=0.538, R_x=0.411, gap=0.127, 2-hand=52.9%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.5381,
+        "medianRightWristX": 0.4114,
+        "medianWristGapX": 0.1266,
+        "twoHandFramePercent": 52.9
+      }
+    },
+    {
+      "srNo": 38,
+      "sourceFilename": "38 curd sweet(2).mp4",
+      "recordingId": "sr038_take2",
+      "takeIndex": 2,
+      "viewpoint": "side",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates ~90-degree side profile view (median L_x=0.625, R_x=0.618, gap=0.006, 2-hand=39.0%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.6246,
+        "medianRightWristX": 0.6183,
+        "medianWristGapX": 0.0063,
+        "twoHandFramePercent": 38.99
+      }
+    },
+    {
+      "srNo": 39,
+      "sourceFilename": "39 egg white.mp4",
+      "recordingId": "sr039_take1",
+      "takeIndex": 1,
+      "viewpoint": "front",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates front-facing view (median L_x=0.595, R_x=0.442, gap=0.153, 2-hand=60.8%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.5953,
+        "medianRightWristX": 0.4421,
+        "medianWristGapX": 0.1532,
+        "twoHandFramePercent": 60.78
+      }
+    },
+    {
+      "srNo": 39,
+      "sourceFilename": "39 egg white(2).mp4",
+      "recordingId": "sr039_take2",
+      "takeIndex": 2,
+      "viewpoint": "side",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates ~90-degree side profile view (median L_x=0.628, R_x=0.606, gap=0.023, 2-hand=45.6%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.6281,
+        "medianRightWristX": 0.6056,
+        "medianWristGapX": 0.0225,
+        "twoHandFramePercent": 45.58
+      }
+    },
+    {
+      "srNo": 40,
+      "sourceFilename": "40 my bag color blue.mp4",
+      "recordingId": "sr040_take1",
+      "takeIndex": 1,
+      "viewpoint": "front",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates front-facing view (median L_x=0.608, R_x=0.409, gap=0.199, 2-hand=70.2%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.6077,
+        "medianRightWristX": 0.4088,
+        "medianWristGapX": 0.1988,
+        "twoHandFramePercent": 70.18
+      }
+    },
+    {
+      "srNo": 40,
+      "sourceFilename": "40 my bag color blue(2).mp4",
+      "recordingId": "sr040_take2",
+      "takeIndex": 2,
+      "viewpoint": "side",
+      "confidence": "high",
+      "reason": "Visually confirmed ~90-degree right-facing side view; hands overlap horizontally (median L_x=0.596, R_x=0.537, gap=0.059).",
+      "visuallyVerified": true,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.5963,
+        "medianRightWristX": 0.537,
+        "medianWristGapX": 0.0593,
+        "twoHandFramePercent": 60.22
+      }
+    },
+    {
+      "srNo": 41,
+      "sourceFilename": "41 dress color green.mp4",
+      "recordingId": "sr041_take1",
+      "takeIndex": 1,
+      "viewpoint": "front",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates front-facing view (median L_x=0.559, R_x=0.390, gap=0.169, 2-hand=79.7%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.5589,
+        "medianRightWristX": 0.3897,
+        "medianWristGapX": 0.1692,
+        "twoHandFramePercent": 79.74
+      }
+    },
+    {
+      "srNo": 41,
+      "sourceFilename": "41 dress color green(2).mp4",
+      "recordingId": "sr041_take2",
+      "takeIndex": 2,
+      "viewpoint": "side",
+      "confidence": "high",
+      "reason": "Visually confirmed ~90-degree right-facing side view; hands overlap horizontally (median L_x=0.580, R_x=0.520, gap=0.060).",
+      "visuallyVerified": true,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.5804,
+        "medianRightWristX": 0.5199,
+        "medianWristGapX": 0.0605,
+        "twoHandFramePercent": 68.79
+      }
+    },
+    {
+      "srNo": 43,
+      "sourceFilename": "43 eyescolor black.mp4",
+      "recordingId": "sr043_take1",
+      "takeIndex": 1,
+      "viewpoint": "side",
+      "confidence": "high",
+      "reason": "Visually confirmed ~90-degree right-facing side view; hands overlap horizontally (median L_x=0.581, R_x=0.517, gap=0.063).",
+      "visuallyVerified": true,
+      "isSingleRecordingClass": true,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.5806,
+        "medianRightWristX": 0.5174,
+        "medianWristGapX": 0.0632,
+        "twoHandFramePercent": 64.24
+      }
+    },
+    {
+      "srNo": 44,
+      "sourceFilename": "44 i black coffe like.mp4",
+      "recordingId": "sr044_take1",
+      "takeIndex": 1,
+      "viewpoint": "side",
+      "confidence": "high",
+      "reason": "Visually confirmed ~90-degree right-facing side view; hands overlap horizontally (median L_x=0.587, R_x=0.553, gap=0.034).",
+      "visuallyVerified": true,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": true,
+      "evidence": {
+        "medianLeftWristX": 0.5872,
+        "medianRightWristX": 0.5528,
+        "medianWristGapX": 0.0343,
+        "twoHandFramePercent": 68.55
+      }
+    },
+    {
+      "srNo": 44,
+      "sourceFilename": "44 i black coffe like(2).mp4",
+      "recordingId": "sr044_take2",
+      "takeIndex": 2,
+      "viewpoint": "front",
+      "confidence": "high",
+      "reason": "Visually confirmed front-facing view; hands separated (median L_x=0.570, R_x=0.391, gap=0.179).",
+      "visuallyVerified": true,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": true,
+      "evidence": {
+        "medianLeftWristX": 0.5701,
+        "medianRightWristX": 0.3915,
+        "medianWristGapX": 0.1786,
+        "twoHandFramePercent": 79.76
+      }
+    },
+    {
+      "srNo": 45,
+      "sourceFilename": "45 she money not.mp4",
+      "recordingId": "sr045_take1",
+      "takeIndex": 1,
+      "viewpoint": "front",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates front-facing view (median L_x=0.603, R_x=0.413, gap=0.190, 2-hand=78.9%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.6028,
+        "medianRightWristX": 0.4128,
+        "medianWristGapX": 0.19,
+        "twoHandFramePercent": 78.86
+      }
+    },
+    {
+      "srNo": 45,
+      "sourceFilename": "45 she money not(2).mp4",
+      "recordingId": "sr045_take2",
+      "takeIndex": 2,
+      "viewpoint": "side",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates ~90-degree side profile view (median L_x=0.584, R_x=0.571, gap=0.013, 2-hand=66.0%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.5844,
+        "medianRightWristX": 0.5713,
+        "medianWristGapX": 0.0131,
+        "twoHandFramePercent": 66.0
+      }
+    },
+    {
+      "srNo": 46,
+      "sourceFilename": "46 apple in vitamin-mineral have.mp4",
+      "recordingId": "sr046_take1",
+      "takeIndex": 1,
+      "viewpoint": "side",
+      "confidence": "high",
+      "reason": "Visually confirmed ~90-degree right-facing side view; hands overlap horizontally (median L_x=0.598, R_x=0.572, gap=0.027).",
+      "visuallyVerified": true,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": true,
+      "evidence": {
+        "medianLeftWristX": 0.5985,
+        "medianRightWristX": 0.5718,
+        "medianWristGapX": 0.0267,
+        "twoHandFramePercent": 58.44
+      }
+    },
+    {
+      "srNo": 46,
+      "sourceFilename": "46 apple in vitamin-mineral have(2).mp4",
+      "recordingId": "sr046_take2",
+      "takeIndex": 2,
+      "viewpoint": "front",
+      "confidence": "high",
+      "reason": "Visually confirmed front-facing view; hands separated (median L_x=0.596, R_x=0.431, gap=0.165).",
+      "visuallyVerified": true,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": true,
+      "evidence": {
+        "medianLeftWristX": 0.5957,
+        "medianRightWristX": 0.4312,
+        "medianWristGapX": 0.1645,
+        "twoHandFramePercent": 78.33
+      }
+    },
+    {
+      "srNo": 47,
+      "sourceFilename": "47 cheese topings good.mp4",
+      "recordingId": "sr047_take1",
+      "takeIndex": 1,
+      "viewpoint": "front",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates front-facing view (median L_x=0.532, R_x=0.399, gap=0.133, 2-hand=67.3%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.5324,
+        "medianRightWristX": 0.399,
+        "medianWristGapX": 0.1334,
+        "twoHandFramePercent": 67.35
+      }
+    },
+    {
+      "srNo": 47,
+      "sourceFilename": "47 cheese topings good(2).mp4",
+      "recordingId": "sr047_take2",
+      "takeIndex": 2,
+      "viewpoint": "side",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates ~90-degree side profile view (median L_x=0.595, R_x=0.572, gap=0.024, 2-hand=65.2%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.5952,
+        "medianRightWristX": 0.5715,
+        "medianWristGapX": 0.0237,
+        "twoHandFramePercent": 65.15
+      }
+    },
+    {
+      "srNo": 48,
+      "sourceFilename": "48 he drink more.mp4",
+      "recordingId": "sr048_take1",
+      "takeIndex": 1,
+      "viewpoint": "front",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates front-facing view (median L_x=0.573, R_x=0.385, gap=0.187, 2-hand=76.3%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.5728,
+        "medianRightWristX": 0.3854,
+        "medianWristGapX": 0.1875,
+        "twoHandFramePercent": 76.3
+      }
+    },
+    {
+      "srNo": 48,
+      "sourceFilename": "48 he drink more(2).mp4",
+      "recordingId": "sr048_take2",
+      "takeIndex": 2,
+      "viewpoint": "side",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates ~90-degree side profile view (median L_x=0.576, R_x=0.545, gap=0.031, 2-hand=54.6%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.5756,
+        "medianRightWristX": 0.545,
+        "medianWristGapX": 0.0306,
+        "twoHandFramePercent": 54.61
+      }
+    },
+    {
+      "srNo": 49,
+      "sourceFilename": "49 she live life like queen.mp4",
+      "recordingId": "sr049_take1",
+      "takeIndex": 1,
+      "viewpoint": "front",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates front-facing view (median L_x=0.594, R_x=0.406, gap=0.188, 2-hand=74.2%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.5938,
+        "medianRightWristX": 0.406,
+        "medianWristGapX": 0.1878,
+        "twoHandFramePercent": 74.18
+      }
+    },
+    {
+      "srNo": 49,
+      "sourceFilename": "49 she live life like queen(2).mp4",
+      "recordingId": "sr049_take2",
+      "takeIndex": 2,
+      "viewpoint": "side",
+      "confidence": "high",
+      "reason": "Visually confirmed ~90-degree right-facing side view; hands overlap horizontally (median L_x=0.594, R_x=0.524, gap=0.070).",
+      "visuallyVerified": true,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.5943,
+        "medianRightWristX": 0.524,
+        "medianWristGapX": 0.0703,
+        "twoHandFramePercent": 65.33
+      }
+    },
+    {
+      "srNo": 50,
+      "sourceFilename": "50 i fruit fork eat.mp4",
+      "recordingId": "sr050_take1",
+      "takeIndex": 1,
+      "viewpoint": "front",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates front-facing view (median L_x=0.585, R_x=0.407, gap=0.179, 2-hand=55.3%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.5853,
+        "medianRightWristX": 0.4065,
+        "medianWristGapX": 0.1788,
+        "twoHandFramePercent": 55.28
+      }
+    },
+    {
+      "srNo": 50,
+      "sourceFilename": "50 i fruit fork eat(2).mp4",
+      "recordingId": "sr050_take2",
+      "takeIndex": 2,
+      "viewpoint": "side",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates ~90-degree side profile view (median L_x=0.601, R_x=0.591, gap=0.009, 2-hand=66.1%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.6008,
+        "medianRightWristX": 0.5914,
+        "medianWristGapX": 0.0094,
+        "twoHandFramePercent": 66.1
+      }
+    },
+    {
+      "srNo": 51,
+      "sourceFilename": "51 Cup color white light.mp4",
+      "recordingId": "sr051_take1",
+      "takeIndex": 1,
+      "viewpoint": "front",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates front-facing view (median L_x=0.601, R_x=0.405, gap=0.196, 2-hand=77.0%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.6007,
+        "medianRightWristX": 0.4052,
+        "medianWristGapX": 0.1955,
+        "twoHandFramePercent": 76.96
+      }
+    },
+    {
+      "srNo": 51,
+      "sourceFilename": "51 Cup color white light(2).mp4",
+      "recordingId": "sr051_take2",
+      "takeIndex": 2,
+      "viewpoint": "side",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates ~90-degree side profile view (median L_x=0.592, R_x=0.552, gap=0.040, 2-hand=59.1%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.5921,
+        "medianRightWristX": 0.5523,
+        "medianWristGapX": 0.0398,
+        "twoHandFramePercent": 59.11
+      }
+    },
+    {
+      "srNo": 52,
+      "sourceFilename": "52 cereals protein have.mp4",
+      "recordingId": "sr052_take1",
+      "takeIndex": 1,
+      "viewpoint": "front",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates front-facing view (median L_x=0.560, R_x=0.380, gap=0.179, 2-hand=87.1%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.5598,
+        "medianRightWristX": 0.3805,
+        "medianWristGapX": 0.1794,
+        "twoHandFramePercent": 87.06
+      }
+    },
+    {
+      "srNo": 52,
+      "sourceFilename": "52 cereals protein have(2).mp4",
+      "recordingId": "sr052_take2",
+      "takeIndex": 2,
+      "viewpoint": "side",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates ~90-degree side profile view (median L_x=0.570, R_x=0.562, gap=0.009, 2-hand=58.0%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.5702,
+        "medianRightWristX": 0.5617,
+        "medianWristGapX": 0.0085,
+        "twoHandFramePercent": 58.02
+      }
+    },
+    {
+      "srNo": 53,
+      "sourceFilename": "53 water cold.mp4",
+      "recordingId": "sr053_take1",
+      "takeIndex": 1,
+      "viewpoint": "side",
+      "confidence": "high",
+      "reason": "Visually confirmed ~90-degree right-facing side view; hands overlap horizontally (median L_x=0.576, R_x=0.543, gap=0.032).",
+      "visuallyVerified": true,
+      "isSingleRecordingClass": true,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.5756,
+        "medianRightWristX": 0.5431,
+        "medianWristGapX": 0.0324,
+        "twoHandFramePercent": 72.81
+      }
+    },
+    {
+      "srNo": 54,
+      "sourceFilename": "54 cookies stale.mp4",
+      "recordingId": "sr054_take1",
+      "takeIndex": 1,
+      "viewpoint": "front",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates front-facing view (median L_x=0.576, R_x=0.380, gap=0.197, 2-hand=88.3%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.5764,
+        "medianRightWristX": 0.3799,
+        "medianWristGapX": 0.1965,
+        "twoHandFramePercent": 88.33
+      }
+    },
+    {
+      "srNo": 54,
+      "sourceFilename": "54 cookies stale(2).mp4",
+      "recordingId": "sr054_take2",
+      "takeIndex": 2,
+      "viewpoint": "side",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates ~90-degree side profile view (median L_x=0.611, R_x=0.568, gap=0.043, 2-hand=67.8%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.6109,
+        "medianRightWristX": 0.5675,
+        "medianWristGapX": 0.0434,
+        "twoHandFramePercent": 67.82
+      }
+    },
+    {
+      "srNo": 55,
+      "sourceFilename": "55 cookies fresh.mp4",
+      "recordingId": "sr055_take1",
+      "takeIndex": 1,
+      "viewpoint": "front",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates front-facing view (median L_x=0.600, R_x=0.380, gap=0.219, 2-hand=51.6%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.5995,
+        "medianRightWristX": 0.3803,
+        "medianWristGapX": 0.2192,
+        "twoHandFramePercent": 51.56
+      }
+    },
+    {
+      "srNo": 55,
+      "sourceFilename": "55 cookies fresh(2).mp4",
+      "recordingId": "sr055_take2",
+      "takeIndex": 2,
+      "viewpoint": "side",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates ~90-degree side profile view (median L_x=0.606, R_x=0.541, gap=0.065, 2-hand=50.5%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.6058,
+        "medianRightWristX": 0.5411,
+        "medianWristGapX": 0.0647,
+        "twoHandFramePercent": 50.48
+      }
+    },
+    {
+      "srNo": 56,
+      "sourceFilename": "56 clothes old.mp4",
+      "recordingId": "sr056_take1",
+      "takeIndex": 1,
+      "viewpoint": "side",
+      "confidence": "high",
+      "reason": "Visually confirmed ~90-degree right-facing side view; hands overlap horizontally (median L_x=0.621, R_x=0.539, gap=0.082).",
+      "visuallyVerified": true,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": true,
+      "evidence": {
+        "medianLeftWristX": 0.6208,
+        "medianRightWristX": 0.5387,
+        "medianWristGapX": 0.0821,
+        "twoHandFramePercent": 50.37
+      }
+    },
+    {
+      "srNo": 56,
+      "sourceFilename": "56 clothes old_1.mp4",
+      "recordingId": "sr056_take2",
+      "takeIndex": 2,
+      "viewpoint": "front",
+      "confidence": "high",
+      "reason": "Visually confirmed front-facing view; hands separated (median L_x=0.622, R_x=0.404, gap=0.218).",
+      "visuallyVerified": true,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": true,
+      "evidence": {
+        "medianLeftWristX": 0.6222,
+        "medianRightWristX": 0.4038,
+        "medianWristGapX": 0.2184,
+        "twoHandFramePercent": 49.43
+      }
+    },
+    {
+      "srNo": 57,
+      "sourceFilename": "57 shirt white.mp4",
+      "recordingId": "sr057_take1",
+      "takeIndex": 1,
+      "viewpoint": "front",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates front-facing view (median L_x=0.603, R_x=0.413, gap=0.190, 2-hand=72.2%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.6026,
+        "medianRightWristX": 0.4127,
+        "medianWristGapX": 0.1899,
+        "twoHandFramePercent": 72.22
+      }
+    },
+    {
+      "srNo": 57,
+      "sourceFilename": "57 shirt white(2).mp4",
+      "recordingId": "sr057_take2",
+      "takeIndex": 2,
+      "viewpoint": "side",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates ~90-degree side profile view (median L_x=0.601, R_x=0.547, gap=0.054, 2-hand=44.4%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.601,
+        "medianRightWristX": 0.5469,
+        "medianWristGapX": 0.0541,
+        "twoHandFramePercent": 44.44
+      }
+    },
+    {
+      "srNo": 58,
+      "sourceFilename": "58 pants old.mp4",
+      "recordingId": "sr058_take1",
+      "takeIndex": 1,
+      "viewpoint": "side",
+      "confidence": "high",
+      "reason": "Visually confirmed ~90-degree right-facing side view; hands overlap horizontally (median L_x=0.648, R_x=0.598, gap=0.050).",
+      "visuallyVerified": true,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": true,
+      "evidence": {
+        "medianLeftWristX": 0.6477,
+        "medianRightWristX": 0.598,
+        "medianWristGapX": 0.0497,
+        "twoHandFramePercent": 30.5
+      }
+    },
+    {
+      "srNo": 58,
+      "sourceFilename": "58 pants old_1.mp4",
+      "recordingId": "sr058_take2",
+      "takeIndex": 2,
+      "viewpoint": "front",
+      "confidence": "high",
+      "reason": "Visually confirmed front-facing view; hands separated (median L_x=0.609, R_x=0.342, gap=0.267).",
+      "visuallyVerified": true,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": true,
+      "evidence": {
+        "medianLeftWristX": 0.6092,
+        "medianRightWristX": 0.342,
+        "medianWristGapX": 0.2672,
+        "twoHandFramePercent": 64.63
+      }
+    },
+    {
+      "srNo": 59,
+      "sourceFilename": "59 socks torn.mp4",
+      "recordingId": "sr059_take1",
+      "takeIndex": 1,
+      "viewpoint": "front",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates front-facing view (median L_x=0.577, R_x=0.370, gap=0.207, 2-hand=81.3%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.5769,
+        "medianRightWristX": 0.3695,
+        "medianWristGapX": 0.2074,
+        "twoHandFramePercent": 81.33
+      }
+    },
+    {
+      "srNo": 59,
+      "sourceFilename": "59 socks torn(2).mp4",
+      "recordingId": "sr059_take2",
+      "takeIndex": 2,
+      "viewpoint": "side",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates ~90-degree side profile view (median L_x=0.610, R_x=0.585, gap=0.025, 2-hand=24.8%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.6097,
+        "medianRightWristX": 0.5846,
+        "medianWristGapX": 0.0251,
+        "twoHandFramePercent": 24.85
+      }
+    },
+    {
+      "srNo": 60,
+      "sourceFilename": "60 shoes dirty.mp4",
+      "recordingId": "sr060_take1",
+      "takeIndex": 1,
+      "viewpoint": "front",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates front-facing view (median L_x=0.602, R_x=0.430, gap=0.173, 2-hand=57.6%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.6025,
+        "medianRightWristX": 0.4295,
+        "medianWristGapX": 0.173,
+        "twoHandFramePercent": 57.58
+      }
+    },
+    {
+      "srNo": 60,
+      "sourceFilename": "60 shoes dirty(2).mp4",
+      "recordingId": "sr060_take2",
+      "takeIndex": 2,
+      "viewpoint": "side",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates ~90-degree side profile view (median L_x=0.624, R_x=0.597, gap=0.027, 2-hand=34.1%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.6237,
+        "medianRightWristX": 0.5967,
+        "medianWristGapX": 0.027,
+        "twoHandFramePercent": 34.09
+      }
+    },
+    {
+      "srNo": 61,
+      "sourceFilename": "61 Health important.mp4",
+      "recordingId": "sr061_take1",
+      "takeIndex": 1,
+      "viewpoint": "front",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates front-facing view (median L_x=0.594, R_x=0.400, gap=0.193, 2-hand=69.2%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.5936,
+        "medianRightWristX": 0.4002,
+        "medianWristGapX": 0.1934,
+        "twoHandFramePercent": 69.23
+      }
+    },
+    {
+      "srNo": 61,
+      "sourceFilename": "61 Health important(2).mp4",
+      "recordingId": "sr061_take2",
+      "takeIndex": 2,
+      "viewpoint": "side",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates ~90-degree side profile view (median L_x=0.633, R_x=0.604, gap=0.028, 2-hand=34.0%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.6325,
+        "medianRightWristX": 0.6044,
+        "medianWristGapX": 0.0282,
+        "twoHandFramePercent": 33.95
+      }
+    },
+    {
+      "srNo": 62,
+      "sourceFilename": "62 your hands wash.mp4",
+      "recordingId": "sr062_take1",
+      "takeIndex": 1,
+      "viewpoint": "front",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates front-facing view (median L_x=0.553, R_x=0.404, gap=0.149, 2-hand=63.0%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.5528,
+        "medianRightWristX": 0.4035,
+        "medianWristGapX": 0.1493,
+        "twoHandFramePercent": 63.03
+      }
+    },
+    {
+      "srNo": 62,
+      "sourceFilename": "62 your hands wash(2).mp4",
+      "recordingId": "sr062_take2",
+      "takeIndex": 2,
+      "viewpoint": "side",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates ~90-degree side profile view (median L_x=0.616, R_x=0.627, gap=-0.012, 2-hand=24.2%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.6156,
+        "medianRightWristX": 0.6273,
+        "medianWristGapX": -0.0117,
+        "twoHandFramePercent": 24.19
+      }
+    },
+    {
+      "srNo": 63,
+      "sourceFilename": "63 i her give ten rupees have.mp4",
+      "recordingId": "sr063_take1",
+      "takeIndex": 1,
+      "viewpoint": "front",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates front-facing view (median L_x=0.566, R_x=0.371, gap=0.195, 2-hand=71.9%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.566,
+        "medianRightWristX": 0.3709,
+        "medianWristGapX": 0.1951,
+        "twoHandFramePercent": 71.93
+      }
+    },
+    {
+      "srNo": 63,
+      "sourceFilename": "63 i her give ten rupees have(2).mp4",
+      "recordingId": "sr063_take2",
+      "takeIndex": 2,
+      "viewpoint": "side",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates ~90-degree side profile view (median L_x=0.625, R_x=0.606, gap=0.019, 2-hand=44.4%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.6246,
+        "medianRightWristX": 0.6061,
+        "medianWristGapX": 0.0185,
+        "twoHandFramePercent": 44.44
+      }
+    },
+    {
+      "srNo": 64,
+      "sourceFilename": "64 Money american use dollars.mp4",
+      "recordingId": "sr064_take1",
+      "takeIndex": 1,
+      "viewpoint": "side",
+      "confidence": "high",
+      "reason": "Visually confirmed ~90-degree right-facing side view; hands overlap horizontally (median L_x=0.557, R_x=0.558, gap=-0.001).",
+      "visuallyVerified": true,
+      "isSingleRecordingClass": true,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.557,
+        "medianRightWristX": 0.5579,
+        "medianWristGapX": -0.0009,
+        "twoHandFramePercent": 42.92
+      }
+    },
+    {
+      "srNo": 65,
+      "sourceFilename": "65 coins many too.mp4",
+      "recordingId": "sr065_take1",
+      "takeIndex": 1,
+      "viewpoint": "front",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates front-facing view (median L_x=0.583, R_x=0.404, gap=0.179, 2-hand=68.7%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.5829,
+        "medianRightWristX": 0.4042,
+        "medianWristGapX": 0.1786,
+        "twoHandFramePercent": 68.67
+      }
+    },
+    {
+      "srNo": 65,
+      "sourceFilename": "65 coins many too(2).mp4",
+      "recordingId": "sr065_take2",
+      "takeIndex": 2,
+      "viewpoint": "side",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates ~90-degree side profile view (median L_x=0.606, R_x=0.603, gap=0.003, 2-hand=62.2%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.606,
+        "medianRightWristX": 0.6033,
+        "medianWristGapX": 0.0028,
+        "twoHandFramePercent": 62.18
+      }
+    },
+    {
+      "srNo": 66,
+      "sourceFilename": "66 ticket cost what.mp4",
+      "recordingId": "sr066_take1",
+      "takeIndex": 1,
+      "viewpoint": "side",
+      "confidence": "high",
+      "reason": "Visually confirmed ~90-degree right-facing side view; hands overlap horizontally (median L_x=0.591, R_x=0.573, gap=0.018).",
+      "visuallyVerified": true,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": true,
+      "evidence": {
+        "medianLeftWristX": 0.5908,
+        "medianRightWristX": 0.5729,
+        "medianWristGapX": 0.018,
+        "twoHandFramePercent": 59.52
+      }
+    },
+    {
+      "srNo": 66,
+      "sourceFilename": "66 tickets cost what.mp4",
+      "recordingId": "sr066_take2",
+      "takeIndex": 2,
+      "viewpoint": "front",
+      "confidence": "high",
+      "reason": "Visually confirmed front-facing view; hands separated (median L_x=0.583, R_x=0.393, gap=0.190).",
+      "visuallyVerified": true,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": true,
+      "evidence": {
+        "medianLeftWristX": 0.5828,
+        "medianRightWristX": 0.3928,
+        "medianWristGapX": 0.19,
+        "twoHandFramePercent": 80.43
+      }
+    },
+    {
+      "srNo": 67,
+      "sourceFilename": "67 i paisa five have.mp4",
+      "recordingId": "sr067_take1",
+      "takeIndex": 1,
+      "viewpoint": "front",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates front-facing view (median L_x=0.568, R_x=0.381, gap=0.187, 2-hand=83.1%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.5681,
+        "medianRightWristX": 0.3811,
+        "medianWristGapX": 0.1869,
+        "twoHandFramePercent": 83.05
+      }
+    },
+    {
+      "srNo": 67,
+      "sourceFilename": "67 i paisa five have(2).mp4",
+      "recordingId": "sr067_take2",
+      "takeIndex": 2,
+      "viewpoint": "side",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates ~90-degree side profile view (median L_x=0.637, R_x=0.607, gap=0.029, 2-hand=55.4%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.6366,
+        "medianRightWristX": 0.6073,
+        "medianWristGapX": 0.0293,
+        "twoHandFramePercent": 55.38
+      }
+    },
+    {
+      "srNo": 68,
+      "sourceFilename": "68 there zoo in animals many.mp4",
+      "recordingId": "sr068_take1",
+      "takeIndex": 1,
+      "viewpoint": "front",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates front-facing view (median L_x=0.574, R_x=0.380, gap=0.194, 2-hand=80.7%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.5744,
+        "medianRightWristX": 0.3801,
+        "medianWristGapX": 0.1943,
+        "twoHandFramePercent": 80.7
+      }
+    },
+    {
+      "srNo": 68,
+      "sourceFilename": "68 there zoo in animals many(2).mp4",
+      "recordingId": "sr068_take2",
+      "takeIndex": 2,
+      "viewpoint": "side",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates ~90-degree side profile view (median L_x=0.632, R_x=0.576, gap=0.057, 2-hand=56.1%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.6323,
+        "medianRightWristX": 0.5757,
+        "medianWristGapX": 0.0566,
+        "twoHandFramePercent": 56.12
+      }
+    },
+    {
+      "srNo": 69,
+      "sourceFilename": "69 Cat apet animal.mp4",
+      "recordingId": "sr069_take1",
+      "takeIndex": 1,
+      "viewpoint": "front",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates front-facing view (median L_x=0.595, R_x=0.394, gap=0.201, 2-hand=79.9%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.5953,
+        "medianRightWristX": 0.3941,
+        "medianWristGapX": 0.2013,
+        "twoHandFramePercent": 79.89
+      }
+    },
+    {
+      "srNo": 69,
+      "sourceFilename": "69 Cat apet animal(2).mp4",
+      "recordingId": "sr069_take2",
+      "takeIndex": 2,
+      "viewpoint": "side",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates ~90-degree side profile view (median L_x=0.584, R_x=0.564, gap=0.020, 2-hand=52.4%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.5842,
+        "medianRightWristX": 0.5639,
+        "medianWristGapX": 0.0203,
+        "twoHandFramePercent": 52.38
+      }
+    },
+    {
+      "srNo": 70,
+      "sourceFilename": "70 dog pet animal.mp4",
+      "recordingId": "sr070_take1",
+      "takeIndex": 1,
+      "viewpoint": "front",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates front-facing view (median L_x=0.582, R_x=0.361, gap=0.221, 2-hand=69.7%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.5824,
+        "medianRightWristX": 0.3612,
+        "medianWristGapX": 0.2212,
+        "twoHandFramePercent": 69.7
+      }
+    },
+    {
+      "srNo": 70,
+      "sourceFilename": "70 dog pet animal(2).mp4",
+      "recordingId": "sr070_take2",
+      "takeIndex": 2,
+      "viewpoint": "side",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates ~90-degree side profile view (median L_x=0.629, R_x=0.567, gap=0.061, 2-hand=59.1%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.6287,
+        "medianRightWristX": 0.5673,
+        "medianWristGapX": 0.0614,
+        "twoHandFramePercent": 59.06
+      }
+    },
+    {
+      "srNo": 71,
+      "sourceFilename": "71 birds sky fly.mp4",
+      "recordingId": "sr071_take1",
+      "takeIndex": 1,
+      "viewpoint": "front",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates front-facing view (median L_x=0.584, R_x=0.403, gap=0.181, 2-hand=75.9%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.5842,
+        "medianRightWristX": 0.4035,
+        "medianWristGapX": 0.1807,
+        "twoHandFramePercent": 75.93
+      }
+    },
+    {
+      "srNo": 71,
+      "sourceFilename": "71 birds sky fly_1.mp4",
+      "recordingId": "sr071_take2",
+      "takeIndex": 2,
+      "viewpoint": "side",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates ~90-degree side profile view (median L_x=0.606, R_x=0.544, gap=0.063, 2-hand=68.5%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.6064,
+        "medianRightWristX": 0.5439,
+        "medianWristGapX": 0.0625,
+        "twoHandFramePercent": 68.54
+      }
+    },
+    {
+      "srNo": 72,
+      "sourceFilename": "72 i bathroom go.mp4",
+      "recordingId": "sr072_take1",
+      "takeIndex": 1,
+      "viewpoint": "front",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates front-facing view (median L_x=0.604, R_x=0.417, gap=0.187, 2-hand=62.1%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.6042,
+        "medianRightWristX": 0.417,
+        "medianWristGapX": 0.1872,
+        "twoHandFramePercent": 62.12
+      }
+    },
+    {
+      "srNo": 72,
+      "sourceFilename": "72 i bathroom go(2).mp4",
+      "recordingId": "sr072_take2",
+      "takeIndex": 2,
+      "viewpoint": "side",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates ~90-degree side profile view (median L_x=0.610, R_x=0.580, gap=0.030, 2-hand=62.7%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.6096,
+        "medianRightWristX": 0.58,
+        "medianWristGapX": 0.0295,
+        "twoHandFramePercent": 62.71
+      }
+    },
+    {
+      "srNo": 73,
+      "sourceFilename": "73 my teeth brush.mp4",
+      "recordingId": "sr073_take1",
+      "takeIndex": 1,
+      "viewpoint": "front",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates front-facing view (median L_x=0.600, R_x=0.424, gap=0.176, 2-hand=75.3%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.6003,
+        "medianRightWristX": 0.4244,
+        "medianWristGapX": 0.1759,
+        "twoHandFramePercent": 75.31
+      }
+    },
+    {
+      "srNo": 73,
+      "sourceFilename": "73 my teeth brush(2).mp4",
+      "recordingId": "sr073_take2",
+      "takeIndex": 2,
+      "viewpoint": "side",
+      "confidence": "high",
+      "reason": "Visually confirmed ~90-degree right-facing side view; hands overlap horizontally (median L_x=0.613, R_x=0.539, gap=0.074).",
+      "visuallyVerified": true,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.6132,
+        "medianRightWristX": 0.539,
+        "medianWristGapX": 0.0742,
+        "twoHandFramePercent": 67.97
+      }
+    },
+    {
+      "srNo": 74,
+      "sourceFilename": "74 her teeth broke.mp4",
+      "recordingId": "sr074_take1",
+      "takeIndex": 1,
+      "viewpoint": "front",
+      "confidence": "high",
+      "reason": "Visually confirmed front-facing view; hands separated (median L_x=0.614, R_x=0.435, gap=0.179).",
+      "visuallyVerified": true,
+      "isSingleRecordingClass": true,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.6142,
+        "medianRightWristX": 0.4348,
+        "medianWristGapX": 0.1794,
+        "twoHandFramePercent": 76.54
+      }
+    },
+    {
+      "srNo": 75,
+      "sourceFilename": "75 sleep well.mp4",
+      "recordingId": "sr075_take1",
+      "takeIndex": 1,
+      "viewpoint": "front",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates front-facing view (median L_x=0.609, R_x=0.411, gap=0.197, 2-hand=58.1%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.6088,
+        "medianRightWristX": 0.4114,
+        "medianWristGapX": 0.1974,
+        "twoHandFramePercent": 58.1
+      }
+    },
+    {
+      "srNo": 75,
+      "sourceFilename": "75 sleep well(2).mp4",
+      "recordingId": "sr075_take2",
+      "takeIndex": 2,
+      "viewpoint": "side",
+      "confidence": "high",
+      "reason": "Visually confirmed ~90-degree right-facing side view (head tilted in sleep gesture); hands clustered right (median L_x=0.663, R_x=0.576, gap=0.088).",
+      "visuallyVerified": true,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.6635,
+        "medianRightWristX": 0.5755,
+        "medianWristGapX": 0.0881,
+        "twoHandFramePercent": 39.05
+      }
+    },
+    {
+      "srNo": 76,
+      "sourceFilename": "76 his hair comb will.mp4",
+      "recordingId": "sr076_take1",
+      "takeIndex": 1,
+      "viewpoint": "front",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates front-facing view (median L_x=0.584, R_x=0.368, gap=0.216, 2-hand=80.1%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.584,
+        "medianRightWristX": 0.3679,
+        "medianWristGapX": 0.2162,
+        "twoHandFramePercent": 80.08
+      }
+    },
+    {
+      "srNo": 76,
+      "sourceFilename": "76 his hair comb will(2).mp4",
+      "recordingId": "sr076_take2",
+      "takeIndex": 2,
+      "viewpoint": "side",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates ~90-degree side profile view (median L_x=0.602, R_x=0.560, gap=0.042, 2-hand=59.4%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.6022,
+        "medianRightWristX": 0.5603,
+        "medianWristGapX": 0.0419,
+        "twoHandFramePercent": 59.4
+      }
+    },
+    {
+      "srNo": 77,
+      "sourceFilename": "77 room in sun light.mp4",
+      "recordingId": "sr077_take1",
+      "takeIndex": 1,
+      "viewpoint": "front",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates front-facing view (median L_x=0.566, R_x=0.369, gap=0.196, 2-hand=85.6%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.5655,
+        "medianRightWristX": 0.3691,
+        "medianWristGapX": 0.1964,
+        "twoHandFramePercent": 85.64
+      }
+    },
+    {
+      "srNo": 77,
+      "sourceFilename": "77 room in sun light 2.mp4",
+      "recordingId": "sr077_take2",
+      "takeIndex": 2,
+      "viewpoint": "side",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates ~90-degree side profile view (median L_x=0.608, R_x=0.563, gap=0.045, 2-hand=70.0%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.6082,
+        "medianRightWristX": 0.563,
+        "medianWristGapX": 0.0452,
+        "twoHandFramePercent": 70.05
+      }
+    },
+    {
+      "srNo": 79,
+      "sourceFilename": "79 your Teeth clean 2.mp4",
+      "recordingId": "sr079_take1",
+      "takeIndex": 1,
+      "viewpoint": "front",
+      "confidence": "high",
+      "reason": "Visually confirmed front-facing view; hands separated (median L_x=0.560, R_x=0.405, gap=0.155).",
+      "visuallyVerified": true,
+      "isSingleRecordingClass": true,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.5597,
+        "medianRightWristX": 0.4051,
+        "medianWristGapX": 0.1546,
+        "twoHandFramePercent": 84.03
+      }
+    },
+    {
+      "srNo": 80,
+      "sourceFilename": "80 floor clean.mp4",
+      "recordingId": "sr080_take1",
+      "takeIndex": 1,
+      "viewpoint": "front",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates front-facing view (median L_x=0.559, R_x=0.399, gap=0.161, 2-hand=84.6%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.5594,
+        "medianRightWristX": 0.3988,
+        "medianWristGapX": 0.1606,
+        "twoHandFramePercent": 84.55
+      }
+    },
+    {
+      "srNo": 80,
+      "sourceFilename": "80 floor clean(2).mp4",
+      "recordingId": "sr080_take2",
+      "takeIndex": 2,
+      "viewpoint": "side",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates ~90-degree side profile view (median L_x=0.633, R_x=0.562, gap=0.071, 2-hand=58.3%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.6329,
+        "medianRightWristX": 0.5622,
+        "medianWristGapX": 0.0707,
+        "twoHandFramePercent": 58.33
+      }
+    },
+    {
+      "srNo": 81,
+      "sourceFilename": "81 this comb wooden.mp4",
+      "recordingId": "sr081_take1",
+      "takeIndex": 1,
+      "viewpoint": "front",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates front-facing view (median L_x=0.566, R_x=0.393, gap=0.173, 2-hand=70.8%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.566,
+        "medianRightWristX": 0.3931,
+        "medianWristGapX": 0.1729,
+        "twoHandFramePercent": 70.83
+      }
+    },
+    {
+      "srNo": 81,
+      "sourceFilename": "81 this comb wooden(2).mp4",
+      "recordingId": "sr081_take2",
+      "takeIndex": 2,
+      "viewpoint": "side",
+      "confidence": "medium",
+      "reason": "Geometry strongly indicates ~90-degree side profile view (median L_x=0.621, R_x=0.561, gap=0.061, 2-hand=50.9%); not individually opened as an image.",
+      "visuallyVerified": false,
+      "isSingleRecordingClass": false,
+      "isSwappedTakeOrder": false,
+      "evidence": {
+        "medianLeftWristX": 0.6214,
+        "medianRightWristX": 0.5606,
+        "medianWristGapX": 0.0608,
+        "twoHandFramePercent": 50.94
+      }
+    }
+  ]
+}

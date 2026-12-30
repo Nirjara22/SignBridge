@@ -1,0 +1,93 @@
+:root {
+  --color-bg: #f6f8f7;
+  --color-surface: #ffffff;
+  --color-surface-subtle: #edf3f2;
+  --color-text: #132a2c;
+  --color-text-muted: #4b6164;
+  --color-accent: #0f766e;
+  --color-accent-hover: #0b5d57;
+  --color-accent-soft: #e4f3f1;
+  --color-accent-text: #ffffff;
+  --color-border: #d7e2e0;
+  --color-glow: rgba(15, 118, 110, 0.1);
+  --shadow-card: 0 8px 24px rgba(19, 42, 44, 0.06);
+  --shadow-card-hover: 0 16px 36px rgba(15, 118, 110, 0.12);
+  --radius-md: 0.625rem;
+  --radius-lg: 1.125rem;
+  --radius-pill: 999px;
+  --container-max: 68rem;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-bg: #0e1819;
+    --color-surface: #142224;
+    --color-surface-subtle: #1b2e31;
+    --color-text: #eaf2f1;
+    --color-text-muted: #9eb4b6;
+    --color-accent: #4cc2b7;
+    --color-accent-hover: #6ad3c9;
+    --color-accent-soft: rgba(76, 194, 183, 0.14);
+    --color-accent-text: #0b1617;
+    --color-border: #253b3e;
+    --color-glow: rgba(76, 194, 183, 0.12);
+    --shadow-card: 0 8px 24px rgba(0, 0, 0, 0.28);
+    --shadow-card-hover: 0 16px 36px rgba(0, 0, 0, 0.4);
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, sans-serif;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Keeps the footer anchored to the bottom on shorter pages */
+.app-shell {
+  min-height: 100vh;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-main {
+  flex: 1;
+  width: 100%;
+}
+
+/* Consistent visible focus outlines for keyboard users */
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

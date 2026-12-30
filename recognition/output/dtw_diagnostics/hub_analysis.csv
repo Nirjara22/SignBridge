@@ -1,0 +1,70 @@
+srNo,english,view_order_in_manifest,shape_wrong_preds,movement_wrong_preds,combined_wrong_preds,t1_two_hand_pct,t2_two_hand_pct
+1,hello how are you,"Standard (T1=Front, T2=Side)",0,3,1,53.8,9.8
+3,familly is big,"Standard (T1=Front, T2=Side)",3,7,4,63.6,13.2
+5,Boy is short,"Standard (T1=Front, T2=Side)",0,3,2,75.7,67.2
+6,girl is hungry,"Standard (T1=Front, T2=Side)",0,3,0,70.4,41.7
+7,Marriage is today,"Standard (T1=Front, T2=Side)",0,0,0,77.2,31.0
+9,uncle gets fruits,"Standard (T1=Front, T2=Side)",1,1,1,80.6,76.3
+10,grandfather is sick,"Standard (T1=Front, T2=Side)",0,0,0,68.3,38.3
+11,Grand mother is going to market,"Standard (T1=Front, T2=Side)",0,0,0,63.5,37.2
+12,Grandmother will go the market,"Standard (T1=Front, T2=Side)",2,1,1,86.8,28.5
+13,grandmother had gone to market,"Standard (T1=Front, T2=Side)",0,0,0,77.6,41.6
+14,baby is cute,"Standard (T1=Front, T2=Side)",0,0,0,53.3,40.0
+15,the couple just seperated,"Standard (T1=Front, T2=Side)",1,0,0,76.4,25.5
+16,they were granted divorced,"Standard (T1=Front, T2=Side)",0,0,0,72.5,28.2
+17,which places can we go to see,"Standard (T1=Front, T2=Side)",0,1,0,75.6,51.1
+18,i came home very late,"Standard (T1=Front, T2=Side)",0,0,0,64.0,41.1
+19,this is not mywork,"Standard (T1=Front, T2=Side)",0,0,0,77.6,70.1
+20,i will let you know in a day,"Standard (T1=Front, T2=Side)",0,0,0,62.5,36.2
+21,we are going out in night,"Standard (T1=Front, T2=Side)",0,0,0,67.3,57.6
+22,This week we are having holiday,"Standard (T1=Front, T2=Side)",0,0,0,77.6,61.5
+23,christmas is a month of celebration,"Standard (T1=Front, T2=Side)",0,1,1,85.8,62.1
+24,this is not a leap year,"Standard (T1=Front, T2=Side)",0,0,1,84.7,44.3
+26,i will eat after him,"Standard (T1=Front, T2=Side)",0,0,0,85.8,50.9
+28,finish your work,"Standard (T1=Front, T2=Side)",0,0,0,54.7,42.0
+29,the temparature near furnac is hot,"Standard (T1=Front, T2=Side)",0,1,0,72.4,30.2
+30,it is veryhot here,"Standard (T1=Front, T2=Side)",0,4,1,68.0,40.5
+31,food is tastty,"Standard (T1=Front, T2=Side)",0,2,1,73.9,70.8
+32,it is cold coffee,"Standard (T1=Front, T2=Side)",1,0,0,77.1,69.2
+33,it is cold in pune,"Standard (T1=Front, T2=Side)",0,6,4,71.7,37.5
+34,pizza is not healhty food,"Standard (T1=Front, T2=Side)",0,1,0,68.0,46.8
+35,milk is good for health,"Standard (T1=Front, T2=Side)",0,0,0,55.8,33.3
+36,children like to drink milk,"Standard (T1=Front, T2=Side)",0,0,0,65.7,52.6
+37,coffee is hot,"Standard (T1=Front, T2=Side)",0,0,0,69.0,38.2
+38,curd is sweet,"Standard (T1=Front, T2=Side)",0,1,1,52.9,39.0
+39,eggs are white,"Standard (T1=Front, T2=Side)",0,1,0,60.8,45.6
+40,my bag is of blue colour,"Standard (T1=Front, T2=Side)",1,1,0,70.2,60.2
+41,the dress is in green,"Standard (T1=Front, T2=Side)",0,1,0,79.7,68.8
+44,i love black  coffee,"SWAPPED (T1=Side, T2=Front)",29,25,10,68.6,79.8
+45,she has no money,"Standard (T1=Front, T2=Side)",1,0,1,78.9,66.0
+46,apple are nutricious,"SWAPPED (T1=Side, T2=Front)",25,4,7,58.4,78.3
+47,cheese toppings are good,"Standard (T1=Front, T2=Side)",0,0,0,67.3,65.2
+48,he drinks too much,"Standard (T1=Front, T2=Side)",0,0,0,76.3,54.6
+49,she is born with silver spoon,"Standard (T1=Front, T2=Side)",0,0,0,74.2,65.3
+50,i eat fruits with fork,"Standard (T1=Front, T2=Side)",1,0,0,55.3,66.1
+51,cup is of white colour,"Standard (T1=Front, T2=Side)",1,1,1,77.0,59.1
+52,cereals have protein,"Standard (T1=Front, T2=Side)",0,0,0,87.1,58.0
+54,cookies are stale,"Standard (T1=Front, T2=Side)",0,0,0,88.3,67.8
+55,cookies are fresh,"Standard (T1=Front, T2=Side)",0,1,0,51.6,50.5
+56,clothes are old,"SWAPPED (T1=Side, T2=Front)",46,7,23,50.4,49.4
+57,shirt is white,"Standard (T1=Front, T2=Side)",1,0,0,72.2,44.4
+58,pants are old,"SWAPPED (T1=Side, T2=Front)",8,21,21,30.5,64.6
+59,socks are torn,"Standard (T1=Front, T2=Side)",0,0,0,81.3,24.8
+60,shoes are dirty,"Standard (T1=Front, T2=Side)",0,0,0,57.6,34.1
+61,Health is important,"Standard (T1=Front, T2=Side)",0,2,4,69.2,34.0
+62,wash your hands,"Standard (T1=Front, T2=Side)",0,0,0,63.0,24.2
+63,i have to give her ten rupees,"Standard (T1=Front, T2=Side)",0,0,0,71.9,44.4
+65,coins are too many,"Standard (T1=Front, T2=Side)",0,0,0,68.7,62.2
+66,what is thecost of tickets,"SWAPPED (T1=Side, T2=Front)",16,14,34,59.5,80.4
+67,i have five paisa,"Standard (T1=Front, T2=Side)",0,0,0,83.1,55.4
+68,there are many animals in zoo,"Standard (T1=Front, T2=Side)",0,0,0,80.7,56.1
+69,Cat is apet animal,"Standard (T1=Front, T2=Side)",0,0,1,79.9,52.4
+70,dog is a pet animal,"Standard (T1=Front, T2=Side)",0,2,0,69.7,59.1
+71,birds fly in sky,"Standard (T1=Front, T2=Side)",0,0,0,75.9,68.5
+72,i go to bathroom,"Standard (T1=Front, T2=Side)",0,0,0,62.1,62.7
+73,i brush  my teeth,"Standard (T1=Front, T2=Side)",0,1,0,75.3,68.0
+75,sleep well,"Standard (T1=Front, T2=Side)",0,5,0,58.1,39.0
+76,he will comb his hair,"Standard (T1=Front, T2=Side)",0,10,1,80.1,59.4
+77,there is sun light in room,"Standard (T1=Front, T2=Side)",0,0,1,85.6,70.0
+80,clean the floor,"Standard (T1=Front, T2=Side)",0,0,0,84.6,58.3
+81,this is a wooden comb,"Standard (T1=Front, T2=Side)",0,1,1,70.8,50.9

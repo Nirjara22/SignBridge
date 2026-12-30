@@ -1,0 +1,773 @@
+[
+  {
+    "srNo": 1,
+    "english": "hello how are you",
+    "marathi": "नमस्कार कसा आहेस",
+    "islGloss": "hello you how?",
+    "videos": [
+      "1 hello you how.mp4",
+      "1 hello you how 2.mp4"
+    ]
+  },
+  {
+    "srNo": 2,
+    "english": "welcome home",
+    "marathi": "घरात स्वागत आहे",
+    "islGloss": "Home welcome",
+    "videos": [
+      "2 Home welcome.mp4"
+    ]
+  },
+  {
+    "srNo": 3,
+    "english": "familly is big",
+    "marathi": "कुटुंब मोठे आहे",
+    "islGloss": "family big",
+    "videos": [
+      "3 family big.mp4",
+      "3 family big(2).mp4"
+    ]
+  },
+  {
+    "srNo": 4,
+    "english": "mother cooks food",
+    "marathi": "आई अन्न शिजवते",
+    "islGloss": "mother food cook",
+    "videos": [
+      "4 mother food cook- Copy.mp4"
+    ]
+  },
+  {
+    "srNo": 5,
+    "english": "Boy is short",
+    "marathi": "मुलगा लहान आहे",
+    "islGloss": "boy short",
+    "videos": [
+      "5 boy short.mp4",
+      "5 boy short(2).mp4"
+    ]
+  },
+  {
+    "srNo": 6,
+    "english": "girl is hungry",
+    "marathi": "मुलगी भुकेली आहे",
+    "islGloss": "girl hungry",
+    "videos": [
+      "6 girl hungry.mp4",
+      "6 girl hungry(2).mp4"
+    ]
+  },
+  {
+    "srNo": 7,
+    "english": "Marriage is today",
+    "marathi": "आज लग्न आहे",
+    "islGloss": "marraige today",
+    "videos": [
+      "7 marraige today.mp4",
+      "7 marraige today(2).mp4"
+    ]
+  },
+  {
+    "srNo": 8,
+    "english": "aunty is watring plants",
+    "marathi": "आंटी झाडांना पाणी देत ​​आहे",
+    "islGloss": "aunty plants water",
+    "videos": [
+      "8 aunty plants water(2).mp4"
+    ]
+  },
+  {
+    "srNo": 9,
+    "english": "uncle gets fruits",
+    "marathi": "काकांना फळे मिळतात",
+    "islGloss": "uncle fruits get",
+    "videos": [
+      "9 uncle friuts get.mp4",
+      "9 uncle friuts get(2).mp4"
+    ]
+  },
+  {
+    "srNo": 10,
+    "english": "grandfather is sick",
+    "marathi": "आजोबा आजारी आहेत",
+    "islGloss": "grandfather sick",
+    "videos": [
+      "10 granfather sick.mp4",
+      "10 granfather sick(2).mp4"
+    ]
+  },
+  {
+    "srNo": 11,
+    "english": "Grand mother is going to market",
+    "marathi": "आजी बाजारात जाणार आहेत",
+    "islGloss": "grand mother market go",
+    "videos": [
+      "11 grand mother market go.mp4",
+      "11 grand mother market go(2).mp4"
+    ]
+  },
+  {
+    "srNo": 12,
+    "english": "Grandmother will go the market",
+    "marathi": "आजी बाजारात जाईल",
+    "islGloss": "grandmother market go will",
+    "videos": [
+      "12 grandmother market go will.mp4",
+      "12 grandmother market go will(2).mp4"
+    ]
+  },
+  {
+    "srNo": 13,
+    "english": "grandmother had gone to market",
+    "marathi": "आजी बाजारात गेली होती",
+    "islGloss": "before grand mother market go finish",
+    "videos": [
+      "13 before grand mother market go finish.mp4",
+      "13 before grand mother market go finish(2).mp4"
+    ]
+  },
+  {
+    "srNo": 14,
+    "english": "baby is cute",
+    "marathi": "बाळ गोंडस आहे",
+    "islGloss": "baby cute",
+    "videos": [
+      "14 baby cute.mp4",
+      "14 baby cute(2).mp4"
+    ]
+  },
+  {
+    "srNo": 15,
+    "english": "the couple just seperated",
+    "marathi": "हे जोडपे नुकतेच विभक्त झाले",
+    "islGloss": "both just seperate",
+    "videos": [
+      "15 both just seperate.mp4",
+      "15 both just seperate(2).mp4"
+    ]
+  },
+  {
+    "srNo": 16,
+    "english": "they were granted divorced",
+    "marathi": "त्यांना घटस्फोट मंजूर करण्यात आला",
+    "islGloss": "they apply divorce",
+    "videos": [
+      "16 they apply divorce.mp4",
+      "16 they apply divorce(2).mp4"
+    ]
+  },
+  {
+    "srNo": 17,
+    "english": "which places can we go to see",
+    "marathi": "आपण कोणत्या ठिकाणी जाऊन पाहू शकतो",
+    "islGloss": "we place see go  which",
+    "videos": [
+      "17 we place see go which.mp4",
+      "17 we place see go which(2).mp4"
+    ]
+  },
+  {
+    "srNo": 18,
+    "english": "i came home very late",
+    "marathi": "मी खूप उशीरा घरी आलो",
+    "islGloss": "i home reach very late",
+    "videos": [
+      "18 i home reach very late.mp4",
+      "18 i home reach very late(2).mp4"
+    ]
+  },
+  {
+    "srNo": 19,
+    "english": "this is not mywork",
+    "marathi": "हे माझे काम नाही",
+    "islGloss": "this work my not",
+    "videos": [
+      "19 this work my not.mp4",
+      "19 this work my not(2).mp4"
+    ]
+  },
+  {
+    "srNo": 20,
+    "english": "i will let you know in a day",
+    "marathi": "मी तुम्हाला एका दिवसात कळवेल",
+    "islGloss": "this day i inform you",
+    "videos": [
+      "20 this day i inform you.mp4",
+      "20 this day i inform you(2).mp4"
+    ]
+  },
+  {
+    "srNo": 21,
+    "english": "we are going out in night",
+    "marathi": "आम्ही रात्री बाहेर जात आहोत",
+    "islGloss": "we night go out",
+    "videos": [
+      "21 we night go out.mp4",
+      "21 we night go out(2).mp4"
+    ]
+  },
+  {
+    "srNo": 22,
+    "english": "This week we are having holiday",
+    "marathi": "या आठवड्यात आम्हाला सुट्टी आहे",
+    "islGloss": "we this week holiday",
+    "videos": [
+      "22 we this week holiday.mp4",
+      "22 we this week holiday(2).mp4"
+    ]
+  },
+  {
+    "srNo": 23,
+    "english": "christmas is a month of celebration",
+    "marathi": "ख्रिसमस हा उत्सवाचा महिना आहे",
+    "islGloss": "christmas month celebration",
+    "videos": [
+      "23 christmas month celebration.mp4",
+      "23 christmas month celebration(2).mp4"
+    ]
+  },
+  {
+    "srNo": 24,
+    "english": "this is not a leap year",
+    "marathi": "हे लीप वर्ष नाही",
+    "islGloss": "this year  feb 29 date leap not",
+    "videos": [
+      "24 this year feb 29 date leap not.mp4",
+      "24 this year feb 29 date leap not(2).mp4"
+    ]
+  },
+  {
+    "srNo": 25,
+    "english": "raju came before tanu",
+    "marathi": "राजू तनुच्या आधी आला",
+    "islGloss": "raju first come tanu after",
+    "videos": [
+      "25 raju first come tanu after.mp4"
+    ]
+  },
+  {
+    "srNo": 26,
+    "english": "i will eat after him",
+    "marathi": "मी त्याच्या मागे खाईन",
+    "islGloss": "first him eat after i eat",
+    "videos": [
+      "26 first him eat after i eat.mp4",
+      "26 first him eat after i eat(2).mp4"
+    ]
+  },
+  {
+    "srNo": 28,
+    "english": "finish your work",
+    "marathi": "तुमचे काम पूर्ण करा",
+    "islGloss": "you work finish",
+    "videos": [
+      "28 you work finish.mp4",
+      "28 you work finish(2).mp4"
+    ]
+  },
+  {
+    "srNo": 29,
+    "english": "the temparature near furnac is hot",
+    "marathi": "भट्टीजवळचे तापमान गरम असते",
+    "islGloss": "furnac machine near temperature hot",
+    "videos": [
+      "29 furnac machine near teamrature hot.mp4",
+      "29 furnac machine near teamrature hot(2).mp4"
+    ]
+  },
+  {
+    "srNo": 30,
+    "english": "it is veryhot here",
+    "marathi": "येथे खूप गरम आहे",
+    "islGloss": "hot very here",
+    "videos": [
+      "30 hot very here.mp4",
+      "30 hot very here(2).mp4"
+    ]
+  },
+  {
+    "srNo": 31,
+    "english": "food is tastty",
+    "marathi": "अन्न चवदार आहे",
+    "islGloss": "food taste good",
+    "videos": [
+      "31 food taste good.mp4",
+      "31 food taste good(2).mp4"
+    ]
+  },
+  {
+    "srNo": 32,
+    "english": "it is cold coffee",
+    "marathi": "ती थंड कॉफी आहे",
+    "islGloss": "it cold coffee",
+    "videos": [
+      "32 it cold coffee.mp4",
+      "32 it cold coffee(2).mp4"
+    ]
+  },
+  {
+    "srNo": 33,
+    "english": "it is cold in pune",
+    "marathi": "पुनरमध्ये थंडी आहे",
+    "islGloss": "pune cold",
+    "videos": [
+      "33 pune cold.mp4",
+      "33 pune cold(2).mp4"
+    ]
+  },
+  {
+    "srNo": 34,
+    "english": "pizza is not healhty food",
+    "marathi": "पिझ्झा हे आरोग्यदायी अन्न नाही",
+    "islGloss": "pizza food healthy not",
+    "videos": [
+      "34 pizza food healthy not.mp4",
+      "34 pizza food healthy not(2).mp4"
+    ]
+  },
+  {
+    "srNo": 35,
+    "english": "milk is good for health",
+    "marathi": "दूध आरोग्यासाठी चांगले आहे",
+    "islGloss": "milk health good",
+    "videos": [
+      "35 milk health good.mp4",
+      "35 milk health good(2).mp4"
+    ]
+  },
+  {
+    "srNo": 36,
+    "english": "children like to drink milk",
+    "marathi": "मुलांना दूध प्यायला आवडते",
+    "islGloss": "children milk drink like",
+    "videos": [
+      "36 children milk drink like.mp4",
+      "36 children milk drink like(2).mp4"
+    ]
+  },
+  {
+    "srNo": 37,
+    "english": "coffee is hot",
+    "marathi": "कॉफी गरम आहे",
+    "islGloss": "coffee hot",
+    "videos": [
+      "37 coffee hot.mp4",
+      "37 coffee hot(2).mp4"
+    ]
+  },
+  {
+    "srNo": 38,
+    "english": "curd is sweet",
+    "marathi": "दही गोड आहे",
+    "islGloss": "curd sweet",
+    "videos": [
+      "38 curd sweet.mp4",
+      "38 curd sweet(2).mp4"
+    ]
+  },
+  {
+    "srNo": 39,
+    "english": "eggs are white",
+    "marathi": "अंडी पांढरी आहेत",
+    "islGloss": "egg white",
+    "videos": [
+      "39 egg white.mp4",
+      "39 egg white(2).mp4"
+    ]
+  },
+  {
+    "srNo": 40,
+    "english": "my bag is of blue colour",
+    "marathi": "माझी बॅग निळ्या रंगाची आहे",
+    "islGloss": "my bag color blue",
+    "videos": [
+      "40 my bag color blue.mp4",
+      "40 my bag color blue(2).mp4"
+    ]
+  },
+  {
+    "srNo": 41,
+    "english": "the dress is in green",
+    "marathi": "ड्रेस हिरव्या रंगात आहे",
+    "islGloss": "dress color green",
+    "videos": [
+      "41 dress color green.mp4",
+      "41 dress color green(2).mp4"
+    ]
+  },
+  {
+    "srNo": 43,
+    "english": "Black eyes",
+    "marathi": "काळे डोळे",
+    "islGloss": "eyescolor black",
+    "videos": [
+      "43 eyescolor black.mp4"
+    ]
+  },
+  {
+    "srNo": 44,
+    "english": "i love black  coffee",
+    "marathi": "मला ब्लॅक कॉफी आवडते",
+    "islGloss": "i black coffe like",
+    "videos": [
+      "44 i black coffe like.mp4",
+      "44 i black coffe like(2).mp4"
+    ]
+  },
+  {
+    "srNo": 45,
+    "english": "she has no money",
+    "marathi": "तिच्याकडे पैसे नाहीत",
+    "islGloss": "she money not",
+    "videos": [
+      "45 she money not.mp4",
+      "45 she money not(2).mp4"
+    ]
+  },
+  {
+    "srNo": 46,
+    "english": "apple are nutricious",
+    "marathi": "सफरचंद पौष्टिक आहेत",
+    "islGloss": "apple in vitamin-mineral have",
+    "videos": [
+      "46 apple in vitamin-mineral have.mp4",
+      "46 apple in vitamin-mineral have(2).mp4"
+    ]
+  },
+  {
+    "srNo": 47,
+    "english": "cheese toppings are good",
+    "marathi": "चीज टॉपी जीएस चांगले आहेत",
+    "islGloss": "cheese topings good",
+    "videos": [
+      "47 cheese topings good.mp4",
+      "47 cheese topings good(2).mp4"
+    ]
+  },
+  {
+    "srNo": 48,
+    "english": "he drinks too much",
+    "marathi": "तो खूप मद्यपान करतो",
+    "islGloss": "he drink more",
+    "videos": [
+      "48 he drink more.mp4",
+      "48 he drink more(2).mp4"
+    ]
+  },
+  {
+    "srNo": 49,
+    "english": "she is born with silver spoon",
+    "marathi": "ती चांदीच्या चमच्याने जन्मली आहे",
+    "islGloss": "she live life like queen",
+    "videos": [
+      "49 she live life like queen.mp4",
+      "49 she live life like queen(2).mp4"
+    ]
+  },
+  {
+    "srNo": 50,
+    "english": "i eat fruits with fork",
+    "marathi": "मी काट्याने फ्युट्स खातो",
+    "islGloss": "i fruit fork eat",
+    "videos": [
+      "50 i fruit fork eat.mp4",
+      "50 i fruit fork eat(2).mp4"
+    ]
+  },
+  {
+    "srNo": 51,
+    "english": "cup is of white colour",
+    "marathi": "कप पांढऱ्या रंगाचा आहे",
+    "islGloss": "Cup color white light",
+    "videos": [
+      "51 Cup color white light.mp4",
+      "51 Cup color white light(2).mp4"
+    ]
+  },
+  {
+    "srNo": 52,
+    "english": "cereals have protein",
+    "marathi": "तृणधान्यांमध्ये प्रथिने असतात",
+    "islGloss": "cereals protein have",
+    "videos": [
+      "52 cereals protein have.mp4",
+      "52 cereals protein have(2).mp4"
+    ]
+  },
+  {
+    "srNo": 53,
+    "english": "water is cold",
+    "marathi": "पाणी थंड आहे",
+    "islGloss": "water  cold",
+    "videos": [
+      "53 water cold.mp4"
+    ]
+  },
+  {
+    "srNo": 54,
+    "english": "cookies are stale",
+    "marathi": "कुकीज शिळ्या आहेत",
+    "islGloss": "cookies stale",
+    "videos": [
+      "54 cookies stale.mp4",
+      "54 cookies stale(2).mp4"
+    ]
+  },
+  {
+    "srNo": 55,
+    "english": "cookies are fresh",
+    "marathi": "कुकीज ताज्या आहेत",
+    "islGloss": "cookies fresh",
+    "videos": [
+      "55 cookies fresh.mp4",
+      "55 cookies fresh(2).mp4"
+    ]
+  },
+  {
+    "srNo": 56,
+    "english": "clothes are old",
+    "marathi": "कपडे जुने आहेत",
+    "islGloss": "clothes old",
+    "videos": [
+      "56 clothes old.mp4",
+      "56 clothes old_1.mp4"
+    ]
+  },
+  {
+    "srNo": 57,
+    "english": "shirt is white",
+    "marathi": "शर्ट पांढरा आहे",
+    "islGloss": "shirt white",
+    "videos": [
+      "57 shirt white.mp4",
+      "57 shirt white(2).mp4"
+    ]
+  },
+  {
+    "srNo": 58,
+    "english": "pants are old",
+    "marathi": "पॅंट जुनी आहे",
+    "islGloss": "pants  old",
+    "videos": [
+      "58 pants old.mp4",
+      "58 pants old_1.mp4"
+    ]
+  },
+  {
+    "srNo": 59,
+    "english": "socks are torn",
+    "marathi": "मोजे फाटलेले आहेत",
+    "islGloss": "socks torn",
+    "videos": [
+      "59 socks torn.mp4",
+      "59 socks torn(2).mp4"
+    ]
+  },
+  {
+    "srNo": 60,
+    "english": "shoes are dirty",
+    "marathi": "शूज गलिच्छ आहेत",
+    "islGloss": "shoes dirty",
+    "videos": [
+      "60 shoes dirty.mp4",
+      "60 shoes dirty(2).mp4"
+    ]
+  },
+  {
+    "srNo": 61,
+    "english": "Health is important",
+    "marathi": "आरोग्य महत्वाचे आहे",
+    "islGloss": "Health important",
+    "videos": [
+      "61 Health important.mp4",
+      "61 Health important(2).mp4"
+    ]
+  },
+  {
+    "srNo": 62,
+    "english": "wash your hands",
+    "marathi": "आपले हात धुआ",
+    "islGloss": "your hands wash",
+    "videos": [
+      "62 your hands wash.mp4",
+      "62 your hands wash(2).mp4"
+    ]
+  },
+  {
+    "srNo": 63,
+    "english": "i have to give her ten rupees",
+    "marathi": "मला तिला दहा रुपये द्यावे लागतील.",
+    "islGloss": "i her give ten rupees have",
+    "videos": [
+      "63 i her give ten rupees have.mp4",
+      "63 i her give ten rupees have(2).mp4"
+    ]
+  },
+  {
+    "srNo": 64,
+    "english": "dollars are american currency",
+    "marathi": "डॉलर हे अमेरिकन चलन आहे.",
+    "islGloss": "Money american use dollars",
+    "videos": [
+      "64 Money american use dollars.mp4"
+    ]
+  },
+  {
+    "srNo": 65,
+    "english": "coins are too many",
+    "marathi": "मला तिला दहा रुपये द्यावे लागतील",
+    "islGloss": "coins many too",
+    "videos": [
+      "65 coins many too.mp4",
+      "65 coins many too(2).mp4"
+    ]
+  },
+  {
+    "srNo": 66,
+    "english": "what is thecost of tickets",
+    "marathi": "तिकिटांची किंमत किती आहे?",
+    "islGloss": "tickets cost  what",
+    "videos": [
+      "66 ticket cost what.mp4",
+      "66 tickets cost what.mp4"
+    ]
+  },
+  {
+    "srNo": 67,
+    "english": "i have five paisa",
+    "marathi": "नाणी खूप आहेत",
+    "islGloss": "i paisa five have",
+    "videos": [
+      "67 i paisa five have.mp4",
+      "67 i paisa five have(2).mp4"
+    ]
+  },
+  {
+    "srNo": 68,
+    "english": "there are many animals in zoo",
+    "marathi": "तिकिटांची किंमत काय आहे",
+    "islGloss": "there zoo in animals many",
+    "videos": [
+      "68 there zoo in animals many.mp4",
+      "68 there zoo in animals many(2).mp4"
+    ]
+  },
+  {
+    "srNo": 69,
+    "english": "Cat is apet animal",
+    "marathi": "मांजर हा चपखल प्राणी आहे",
+    "islGloss": "Cat  apet animal",
+    "videos": [
+      "69 Cat apet animal.mp4",
+      "69 Cat apet animal(2).mp4"
+    ]
+  },
+  {
+    "srNo": 70,
+    "english": "dog is a pet animal",
+    "marathi": "कुत्रा हा पाळीव प्राणी आहे",
+    "islGloss": "dog  pet animal",
+    "videos": [
+      "70 dog pet animal.mp4",
+      "70 dog pet animal(2).mp4"
+    ]
+  },
+  {
+    "srNo": 71,
+    "english": "birds fly in sky",
+    "marathi": "पक्षी आकाशात उडतात",
+    "islGloss": "birds sky fly",
+    "videos": [
+      "71 birds sky fly.mp4",
+      "71 birds sky fly_1.mp4"
+    ]
+  },
+  {
+    "srNo": 72,
+    "english": "i go to bathroom",
+    "marathi": "मी बाथरूमला जातो",
+    "islGloss": "i  bathroom go",
+    "videos": [
+      "72 i bathroom go.mp4",
+      "72 i bathroom go(2).mp4"
+    ]
+  },
+  {
+    "srNo": 73,
+    "english": "i brush  my teeth",
+    "marathi": "मी दात घासतो",
+    "islGloss": "my teeth brush",
+    "videos": [
+      "73 my teeth brush.mp4",
+      "73 my teeth brush(2).mp4"
+    ]
+  },
+  {
+    "srNo": 74,
+    "english": "she broke her teeth",
+    "marathi": "तिने तिचे दात तोडले",
+    "islGloss": "her  teeth  broke",
+    "videos": [
+      "74 her teeth broke.mp4"
+    ]
+  },
+  {
+    "srNo": 75,
+    "english": "sleep well",
+    "marathi": "चांगली झोप",
+    "islGloss": "sleep well",
+    "videos": [
+      "75 sleep well.mp4",
+      "75 sleep well(2).mp4"
+    ]
+  },
+  {
+    "srNo": 76,
+    "english": "he will comb his hair",
+    "marathi": "तो त्याचे केस चोळणार आहे.",
+    "islGloss": "his hair  comb will",
+    "videos": [
+      "76 his hair comb will.mp4",
+      "76 his hair comb will(2).mp4"
+    ]
+  },
+  {
+    "srNo": 77,
+    "english": "there is sun light in room",
+    "marathi": "खोलीत सूर्यप्रकाश आहे",
+    "islGloss": "room in sun  light",
+    "videos": [
+      "77 room in sun light.mp4",
+      "77 room in sun light 2.mp4"
+    ]
+  },
+  {
+    "srNo": 79,
+    "english": "clean yourTeeth",
+    "marathi": "आपले दात स्वच्छ करा",
+    "islGloss": "your Teeth clean",
+    "videos": [
+      "79 your Teeth clean 2.mp4"
+    ]
+  },
+  {
+    "srNo": 80,
+    "english": "clean the floor",
+    "marathi": "फरशी स्वच्छ करा",
+    "islGloss": "floor clean",
+    "videos": [
+      "80 floor clean.mp4",
+      "80 floor clean(2).mp4"
+    ]
+  },
+  {
+    "srNo": 81,
+    "english": "this is a wooden comb",
+    "marathi": "ही एक लाकडी कंगवा आहे",
+    "islGloss": "this comb  wooden",
+    "videos": [
+      "81 this comb wooden.mp4",
+      "81 this comb wooden(2).mp4"
+    ]
+  }
+]

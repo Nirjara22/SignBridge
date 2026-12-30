@@ -1,0 +1,132 @@
+{
+  "auditType": "read-only recording availability audit",
+  "datasetDirectory": "dataset-source/",
+  "totalSubfolders": 0,
+  "totalFiles": 153,
+  "totalVideoFiles": 152,
+  "nonVideoFiles": [
+    "marathi-English_ISLgloss1.xlsx"
+  ],
+  "referencedUniqueVideos": 147,
+  "uniqueVideosBySha256": 147,
+  "duplicateHashGroupCount": 5,
+  "duplicateFileCount": 5,
+  "missingReferencedFiles": [],
+  "unreferencedVideoFiles": [
+    {
+      "filename": "2 Home welcome- Copy.mp4",
+      "sizeBytes": 2034036,
+      "sha256": "9FB0C7ADB1E7DF297D85F2A14377E19EDF5EF991F6F7C3D5A253018334AF22DD",
+      "isExactDuplicateOfReferenced": true,
+      "matchingReferencedFiles": [
+        "2 Home welcome.mp4"
+      ],
+      "matchingSrNo": [
+        2
+      ],
+      "matchingViewpoint": [
+        "front"
+      ]
+    },
+    {
+      "filename": "4 mother food cook- Copy-CokUY0.mp4",
+      "sizeBytes": 2395839,
+      "sha256": "BB67A6CAE5940206260B16868397D4E5643CDF6D1C3371954579D9980BC5AFAF",
+      "isExactDuplicateOfReferenced": true,
+      "matchingReferencedFiles": [
+        "4 mother food cook- Copy.mp4"
+      ],
+      "matchingSrNo": [
+        4
+      ],
+      "matchingViewpoint": [
+        "side"
+      ]
+    },
+    {
+      "filename": "53 water cold- Copy.mp4",
+      "sizeBytes": 1457696,
+      "sha256": "041ECB3E8D2C28CE0316CB526418C53EF290B3731500326A3984C407458C9F84",
+      "isExactDuplicateOfReferenced": true,
+      "matchingReferencedFiles": [
+        "53 water cold.mp4"
+      ],
+      "matchingSrNo": [
+        53
+      ],
+      "matchingViewpoint": [
+        "side"
+      ]
+    },
+    {
+      "filename": "64 Money american use dollars-GZoEyI.mp4",
+      "sizeBytes": 2997579,
+      "sha256": "B46C2016927AFA06D030C1EA2CCF9F2F24432F28CC9D5E47439A0223E577A62D",
+      "isExactDuplicateOfReferenced": true,
+      "matchingReferencedFiles": [
+        "64 Money american use dollars.mp4"
+      ],
+      "matchingSrNo": [
+        64
+      ],
+      "matchingViewpoint": [
+        "side"
+      ]
+    },
+    {
+      "filename": "8 aunty plants water(2)- Copy.mp4",
+      "sizeBytes": 3689140,
+      "sha256": "5F3C33825FE26E941338DFAE7DF0ECCB0FB7EED295B7AAF1874EC9976F2F1AA2",
+      "isExactDuplicateOfReferenced": true,
+      "matchingReferencedFiles": [
+        "8 aunty plants water(2).mp4"
+      ],
+      "matchingSrNo": [
+        8
+      ],
+      "matchingViewpoint": [
+        "side"
+      ]
+    }
+  ],
+  "additionalUniqueRecordingsFound": 0,
+  "classesWithMoreThanOneFrontVideo": [],
+  "classesWithMoreThanTwoUniqueVideos": [],
+  "sentenceClassBreakdown": {
+    "totalClasses": 78,
+    "frontAndSidePairClasses": 69,
+    "frontOnlyClasses": [
+      2,
+      25,
+      74,
+      79
+    ],
+    "sideOnlyClasses": [
+      4,
+      8,
+      43,
+      53,
+      64
+    ]
+  },
+  "signerAssessment": {
+    "multipleSignersDetected": false,
+    "observation": "All visually inspected samples across sr001–sr081 (including 12 spread-out front-view samples, all 9 single-take videos, the 5 swapped pairs, borderline videos, and all 5 unreferenced copies) show the same single male signer in a black polo shirt against the same green-screen studio background, recorded from two camera viewpoints (front and ~90-degree right-facing side). Note: not all 147 videos were opened individually as images.",
+    "spreadSampleChecked": [
+      "1 hello you how.mp4",
+      "9 uncle friuts get.mp4",
+      "16 they apply divorce.mp4",
+      "22 we this week holiday.mp4",
+      "30 hot very here.mp4",
+      "36 children milk drink like.mp4",
+      "45 she money not.mp4",
+      "51 Cup color white light.mp4",
+      "59 socks torn.mp4",
+      "66 tickets cost what.mp4",
+      "73 my teeth brush.mp4",
+      "81 this comb wooden.mp4"
+    ]
+  },
+  "hasEnoughAdditionalFrontRecordingsForIndependentTestSet": false,
+  "conclusion": "No additional unique front-facing recordings exist inside dataset-source/. All 5 unreferenced files are exact SHA-256 duplicates of already-referenced videos. Every front-facing class has exactly 1 front-facing recording of the same signer."
+}

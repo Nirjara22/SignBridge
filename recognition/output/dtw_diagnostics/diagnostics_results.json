@@ -1,0 +1,662 @@
+{
+  "reproducibilityVerified": true,
+  "maxFastVsOriginalDtwDiff": 0.0,
+  "swappedViewClasses": [
+    44,
+    46,
+    56,
+    58,
+    66
+  ],
+  "strideStats": {
+    "stride4": {
+      "avgTrimLeadFrames": 0.0,
+      "avgTrimTrailFrames": 0.0,
+      "maxTrimLeadFrames": 0,
+      "maxTrimTrailFrames": 0,
+      "avgSampledFrames": 46.1
+    },
+    "stride2": {
+      "avgTrimLeadFrames": 0.0,
+      "avgTrimTrailFrames": 0.0,
+      "maxTrimLeadFrames": 0,
+      "maxTrimTrailFrames": 0,
+      "avgSampledFrames": 91.6
+    },
+    "stride1": {
+      "avgTrimLeadFrames": 0.0,
+      "avgTrimTrailFrames": 0.0,
+      "maxTrimLeadFrames": 0,
+      "maxTrimTrailFrames": 0,
+      "avgSampledFrames": 182.6
+    }
+  },
+  "experiments": [
+    {
+      "label": "repro_stride4_p1.0_w50_50",
+      "missingPenalty": 1.0,
+      "shapeWeight": 0.5,
+      "moveWeight": 0.5,
+      "elapsedSec": 66.93,
+      "combined": {
+        "overall": {
+          "queries": 138,
+          "top1Correct": 15,
+          "top1AccuracyPercent": 10.87,
+          "top5Correct": 53,
+          "top5AccuracyPercent": 38.41
+        },
+        "dirA": {
+          "queries": 69,
+          "top1Correct": 6,
+          "top1AccuracyPercent": 8.7,
+          "top5Correct": 24,
+          "top5AccuracyPercent": 34.78
+        },
+        "dirB": {
+          "queries": 69,
+          "top1Correct": 9,
+          "top1AccuracyPercent": 13.04,
+          "top5Correct": 29,
+          "top5AccuracyPercent": 42.03
+        },
+        "topHubs": [
+          [
+            66,
+            34
+          ],
+          [
+            56,
+            23
+          ],
+          [
+            58,
+            21
+          ],
+          [
+            44,
+            10
+          ],
+          [
+            46,
+            7
+          ]
+        ]
+      },
+      "shape": {
+        "overall": {
+          "queries": 138,
+          "top1Correct": 1,
+          "top1AccuracyPercent": 0.72,
+          "top5Correct": 15,
+          "top5AccuracyPercent": 10.87
+        },
+        "dirA": {
+          "queries": 69,
+          "top1Correct": 0,
+          "top1AccuracyPercent": 0.0,
+          "top5Correct": 7,
+          "top5AccuracyPercent": 10.14
+        },
+        "dirB": {
+          "queries": 69,
+          "top1Correct": 1,
+          "top1AccuracyPercent": 1.45,
+          "top5Correct": 8,
+          "top5AccuracyPercent": 11.59
+        }
+      },
+      "movement": {
+        "overall": {
+          "queries": 138,
+          "top1Correct": 6,
+          "top1AccuracyPercent": 4.35,
+          "top5Correct": 16,
+          "top5AccuracyPercent": 11.59
+        },
+        "dirA": {
+          "queries": 69,
+          "top1Correct": 2,
+          "top1AccuracyPercent": 2.9,
+          "top5Correct": 7,
+          "top5AccuracyPercent": 10.14
+        },
+        "dirB": {
+          "queries": 69,
+          "top1Correct": 4,
+          "top1AccuracyPercent": 5.8,
+          "top5Correct": 9,
+          "top5AccuracyPercent": 13.04
+        }
+      }
+    },
+    {
+      "label": "stride2_p1.0_w50_50",
+      "missingPenalty": 1.0,
+      "shapeWeight": 0.5,
+      "moveWeight": 0.5,
+      "elapsedSec": 94.45,
+      "combined": {
+        "overall": {
+          "queries": 138,
+          "top1Correct": 15,
+          "top1AccuracyPercent": 10.87,
+          "top5Correct": 56,
+          "top5AccuracyPercent": 40.58
+        },
+        "dirA": {
+          "queries": 69,
+          "top1Correct": 6,
+          "top1AccuracyPercent": 8.7,
+          "top5Correct": 26,
+          "top5AccuracyPercent": 37.68
+        },
+        "dirB": {
+          "queries": 69,
+          "top1Correct": 9,
+          "top1AccuracyPercent": 13.04,
+          "top5Correct": 30,
+          "top5AccuracyPercent": 43.48
+        },
+        "topHubs": [
+          [
+            66,
+            37
+          ],
+          [
+            56,
+            27
+          ],
+          [
+            44,
+            17
+          ],
+          [
+            58,
+            9
+          ],
+          [
+            46,
+            8
+          ]
+        ]
+      }
+    },
+    {
+      "label": "stride1_p1.0_w50_50",
+      "missingPenalty": 1.0,
+      "shapeWeight": 0.5,
+      "moveWeight": 0.5,
+      "elapsedSec": 55.95,
+      "combined": {
+        "overall": {
+          "queries": 138,
+          "top1Correct": 17,
+          "top1AccuracyPercent": 12.32,
+          "top5Correct": 50,
+          "top5AccuracyPercent": 36.23
+        },
+        "dirA": {
+          "queries": 69,
+          "top1Correct": 7,
+          "top1AccuracyPercent": 10.14,
+          "top5Correct": 22,
+          "top5AccuracyPercent": 31.88
+        },
+        "dirB": {
+          "queries": 69,
+          "top1Correct": 10,
+          "top1AccuracyPercent": 14.49,
+          "top5Correct": 28,
+          "top5AccuracyPercent": 40.58
+        },
+        "topHubs": [
+          [
+            56,
+            27
+          ],
+          [
+            66,
+            26
+          ],
+          [
+            58,
+            22
+          ],
+          [
+            44,
+            21
+          ],
+          [
+            46,
+            8
+          ]
+        ]
+      }
+    },
+    {
+      "label": "stride4_p0.5_w50_50",
+      "missingPenalty": 0.5,
+      "shapeWeight": 0.5,
+      "moveWeight": 0.5,
+      "elapsedSec": 11.22,
+      "combined": {
+        "overall": {
+          "queries": 138,
+          "top1Correct": 3,
+          "top1AccuracyPercent": 2.17,
+          "top5Correct": 7,
+          "top5AccuracyPercent": 5.07
+        },
+        "dirA": {
+          "queries": 69,
+          "top1Correct": 2,
+          "top1AccuracyPercent": 2.9,
+          "top5Correct": 5,
+          "top5AccuracyPercent": 7.25
+        },
+        "dirB": {
+          "queries": 69,
+          "top1Correct": 1,
+          "top1AccuracyPercent": 1.45,
+          "top5Correct": 2,
+          "top5AccuracyPercent": 2.9
+        },
+        "topHubs": [
+          [
+            44,
+            26
+          ],
+          [
+            58,
+            13
+          ],
+          [
+            1,
+            13
+          ],
+          [
+            29,
+            12
+          ],
+          [
+            46,
+            9
+          ]
+        ]
+      }
+    },
+    {
+      "label": "stride4_p2.0_w50_50",
+      "missingPenalty": 2.0,
+      "shapeWeight": 0.5,
+      "moveWeight": 0.5,
+      "elapsedSec": 11.27,
+      "combined": {
+        "overall": {
+          "queries": 138,
+          "top1Correct": 8,
+          "top1AccuracyPercent": 5.8,
+          "top5Correct": 37,
+          "top5AccuracyPercent": 26.81
+        },
+        "dirA": {
+          "queries": 69,
+          "top1Correct": 4,
+          "top1AccuracyPercent": 5.8,
+          "top5Correct": 15,
+          "top5AccuracyPercent": 21.74
+        },
+        "dirB": {
+          "queries": 69,
+          "top1Correct": 4,
+          "top1AccuracyPercent": 5.8,
+          "top5Correct": 22,
+          "top5AccuracyPercent": 31.88
+        },
+        "topHubs": [
+          [
+            66,
+            43
+          ],
+          [
+            56,
+            29
+          ],
+          [
+            44,
+            14
+          ],
+          [
+            58,
+            12
+          ],
+          [
+            46,
+            12
+          ]
+        ]
+      }
+    },
+    {
+      "label": "stride4_p1.0_w75_25",
+      "missingPenalty": 1.0,
+      "shapeWeight": 0.75,
+      "moveWeight": 0.25,
+      "elapsedSec": 11.24,
+      "combined": {
+        "overall": {
+          "queries": 138,
+          "top1Correct": 10,
+          "top1AccuracyPercent": 7.25,
+          "top5Correct": 46,
+          "top5AccuracyPercent": 33.33
+        },
+        "dirA": {
+          "queries": 69,
+          "top1Correct": 4,
+          "top1AccuracyPercent": 5.8,
+          "top5Correct": 18,
+          "top5AccuracyPercent": 26.09
+        },
+        "dirB": {
+          "queries": 69,
+          "top1Correct": 6,
+          "top1AccuracyPercent": 8.7,
+          "top5Correct": 28,
+          "top5AccuracyPercent": 40.58
+        },
+        "topHubs": [
+          [
+            56,
+            34
+          ],
+          [
+            66,
+            33
+          ],
+          [
+            44,
+            20
+          ],
+          [
+            46,
+            14
+          ],
+          [
+            58,
+            11
+          ]
+        ]
+      }
+    },
+    {
+      "label": "stride4_p1.0_w25_75",
+      "missingPenalty": 1.0,
+      "shapeWeight": 0.25,
+      "moveWeight": 0.75,
+      "elapsedSec": 11.32,
+      "combined": {
+        "overall": {
+          "queries": 138,
+          "top1Correct": 10,
+          "top1AccuracyPercent": 7.25,
+          "top5Correct": 41,
+          "top5AccuracyPercent": 29.71
+        },
+        "dirA": {
+          "queries": 69,
+          "top1Correct": 5,
+          "top1AccuracyPercent": 7.25,
+          "top5Correct": 19,
+          "top5AccuracyPercent": 27.54
+        },
+        "dirB": {
+          "queries": 69,
+          "top1Correct": 5,
+          "top1AccuracyPercent": 7.25,
+          "top5Correct": 22,
+          "top5AccuracyPercent": 31.88
+        },
+        "topHubs": [
+          [
+            66,
+            27
+          ],
+          [
+            58,
+            26
+          ],
+          [
+            44,
+            22
+          ],
+          [
+            56,
+            11
+          ],
+          [
+            46,
+            10
+          ]
+        ]
+      }
+    },
+    {
+      "label": "stride4_trim_zero_hand_edges",
+      "missingPenalty": 1.0,
+      "shapeWeight": 0.5,
+      "moveWeight": 0.5,
+      "elapsedSec": 11.21,
+      "combined": {
+        "overall": {
+          "queries": 138,
+          "top1Correct": 16,
+          "top1AccuracyPercent": 11.59,
+          "top5Correct": 56,
+          "top5AccuracyPercent": 40.58
+        },
+        "dirA": {
+          "queries": 69,
+          "top1Correct": 7,
+          "top1AccuracyPercent": 10.14,
+          "top5Correct": 26,
+          "top5AccuracyPercent": 37.68
+        },
+        "dirB": {
+          "queries": 69,
+          "top1Correct": 9,
+          "top1AccuracyPercent": 13.04,
+          "top5Correct": 30,
+          "top5AccuracyPercent": 43.48
+        },
+        "topHubs": [
+          [
+            66,
+            32
+          ],
+          [
+            56,
+            24
+          ],
+          [
+            58,
+            23
+          ],
+          [
+            44,
+            13
+          ],
+          [
+            46,
+            5
+          ]
+        ]
+      },
+      "trimStats": {
+        "avgTrimLeadFrames": 0.57,
+        "avgTrimTrailFrames": 0.01,
+        "maxTrimLeadFrames": 28,
+        "maxTrimTrailFrames": 1,
+        "avgSampledFrames": 45.9
+      }
+    },
+    {
+      "label": "stride4_trim_low_motion_edges",
+      "missingPenalty": 1.0,
+      "shapeWeight": 0.5,
+      "moveWeight": 0.5,
+      "elapsedSec": 11.05,
+      "combined": {
+        "overall": {
+          "queries": 138,
+          "top1Correct": 19,
+          "top1AccuracyPercent": 13.77,
+          "top5Correct": 56,
+          "top5AccuracyPercent": 40.58
+        },
+        "dirA": {
+          "queries": 69,
+          "top1Correct": 8,
+          "top1AccuracyPercent": 11.59,
+          "top5Correct": 28,
+          "top5AccuracyPercent": 40.58
+        },
+        "dirB": {
+          "queries": 69,
+          "top1Correct": 11,
+          "top1AccuracyPercent": 15.94,
+          "top5Correct": 28,
+          "top5AccuracyPercent": 40.58
+        },
+        "topHubs": [
+          [
+            56,
+            35
+          ],
+          [
+            66,
+            23
+          ],
+          [
+            58,
+            19
+          ],
+          [
+            44,
+            15
+          ],
+          [
+            46,
+            7
+          ]
+        ]
+      },
+      "trimStats": {
+        "avgTrimLeadFrames": 2.07,
+        "avgTrimTrailFrames": 0.41,
+        "maxTrimLeadFrames": 31,
+        "maxTrimTrailFrames": 11,
+        "avgSampledFrames": 45.4
+      }
+    }
+  ],
+  "unconfoundedFrontVsSideDiagnostic": {
+    "label": "front_vs_side_unconfounded_stride4_p1.0_w50_50",
+    "missingPenalty": 1.0,
+    "shapeWeight": 0.5,
+    "moveWeight": 0.5,
+    "elapsedSec": 30.77,
+    "combined": {
+      "overall": {
+        "queries": 138,
+        "top1Correct": 47,
+        "top1AccuracyPercent": 34.06,
+        "top5Correct": 77,
+        "top5AccuracyPercent": 55.8
+      },
+      "dirA": {
+        "queries": 69,
+        "top1Correct": 23,
+        "top1AccuracyPercent": 33.33,
+        "top5Correct": 39,
+        "top5AccuracyPercent": 56.52
+      },
+      "dirB": {
+        "queries": 69,
+        "top1Correct": 24,
+        "top1AccuracyPercent": 34.78,
+        "top5Correct": 38,
+        "top5AccuracyPercent": 55.07
+      },
+      "topHubs": [
+        [
+          3,
+          12
+        ],
+        [
+          33,
+          11
+        ],
+        [
+          61,
+          10
+        ],
+        [
+          24,
+          7
+        ],
+        [
+          81,
+          5
+        ]
+      ]
+    },
+    "shape": {
+      "overall": {
+        "queries": 138,
+        "top1Correct": 19,
+        "top1AccuracyPercent": 13.77,
+        "top5Correct": 56,
+        "top5AccuracyPercent": 40.58
+      },
+      "dirA": {
+        "queries": 69,
+        "top1Correct": 6,
+        "top1AccuracyPercent": 8.7,
+        "top5Correct": 27,
+        "top5AccuracyPercent": 39.13
+      },
+      "dirB": {
+        "queries": 69,
+        "top1Correct": 13,
+        "top1AccuracyPercent": 18.84,
+        "top5Correct": 29,
+        "top5AccuracyPercent": 42.03
+      }
+    },
+    "movement": {
+      "overall": {
+        "queries": 138,
+        "top1Correct": 10,
+        "top1AccuracyPercent": 7.25,
+        "top5Correct": 22,
+        "top5AccuracyPercent": 15.94
+      },
+      "dirA": {
+        "queries": 69,
+        "top1Correct": 6,
+        "top1AccuracyPercent": 8.7,
+        "top5Correct": 9,
+        "top5AccuracyPercent": 13.04
+      },
+      "dirB": {
+        "queries": 69,
+        "top1Correct": 4,
+        "top1AccuracyPercent": 5.8,
+        "top5Correct": 13,
+        "top5AccuracyPercent": 18.84
+      }
+    }
+  }
+}

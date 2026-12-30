@@ -1,0 +1,94 @@
+.logo {
+  --brand-text-color: #0b4a6f;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+@media (prefers-color-scheme: dark) {
+  .logo {
+    --brand-text-color: #eaf4f9;
+  }
+}
+
+.image {
+  display: block;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.brandText {
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  color: var(--brand-text-color);
+  line-height: 1;
+}
+
+/* Size variants preserving the natural 312x263 logo proportions */
+.sm {
+  gap: 0.5rem;
+}
+
+.sm .image {
+  height: 2.25rem; /* 36px tall */
+}
+
+.sm .brandText {
+  font-size: 1.05rem;
+}
+
+.md {
+  gap: 0.65rem;
+}
+
+.md .image {
+  height: 2.75rem; /* 44px tall */
+}
+
+.md .brandText {
+  font-size: 1.35rem;
+}
+
+.lg {
+  gap: 0.9rem;
+}
+
+.lg .image {
+  height: clamp(4.5rem, 11vw, 6.25rem); /* 72px to 100px tall */
+}
+
+.lg .brandText {
+  font-size: clamp(1.85rem, 4.5vw, 2.75rem);
+}
+
+@media (max-width: 480px) {
+  .sm {
+    gap: 0.4rem;
+  }
+
+  .sm .image {
+    height: 2rem;
+  }
+
+  .sm .brandText {
+    font-size: 0.95rem;
+  }
+
+  .md {
+    gap: 0.5rem;
+  }
+
+  .md .image {
+    height: 2.35rem;
+  }
+
+  .md .brandText {
+    font-size: 1.15rem;
+  }
+}
