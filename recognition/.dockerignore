@@ -1,0 +1,25 @@
+# Exclude local virtual environments and caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Exclude large non-runtime intermediate outputs and diagnostic artifacts
+output/landmarks/
+output/normalized/
+output/pose_landmarks/
+output/recording_audit/
+output/1_hello_you_how_hands.mp4
+output/sample_frame_hands.jpg
+output/dtw_baseline/*.csv
+output/dtw_baseline/results.json
+output/dtw_baseline/report.md
+output/dtw_diagnostics/*.csv
+output/dtw_diagnostics/*.jpg
+output/dtw_diagnostics/diagnostics_results.json
+output/dtw_diagnostics/report.md
+
+# Local test/misc files
+test_hand_detection.py
+.env
+.env.*

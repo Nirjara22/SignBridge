@@ -17,8 +17,10 @@ const PYTHON_EXECUTABLE = path.join(
 const PREDICT_SCRIPT = path.join(PROJECT_ROOT, "recognition", "predict_sign.py");
 
 const MAX_UPLOAD_BYTES = 50 * 1024 * 1024; // 50 MB safety limit
-const PROCESS_TIMEOUT_MS = 60_000; // 60 seconds timeout
+const LOCAL_TIMEOUT_MS = 60_000; // 60 s for local Python subprocess
+const REMOTE_TIMEOUT_MS = 120_000; // 120 s (> FastAPI's 90 s timeout)
 const RESULT_PREFIX = "SIGNBRIDGE_RESULT:";
+const UNRECOGNIZED_MESSAGE = "Unable to recognize this sign. Please try again.";
 
 const ALLOWED_EXTENSIONS = new Set([".mp4", ".webm"]);
 const ALLOWED_MIME_PREFIXES = ["video/mp4", "video/webm"];
@@ -34,6 +36,112 @@ function getSafeExtension(file) {
   if (mime.startsWith("video/mp4")) return ".mp4";
   if (mime.startsWith("video/webm")) return ".webm";
   return "";
+}
+
+function getRemoteRecogniseUrl() {
+  const raw = process.env.RECOGNITION_API_URL?.trim();
+  if (!raw) {
+    return null;
+  }
+
+  const normalized = raw.replace(/\/+$/, "");
+  const parsed = new URL(normalized);
+  if (parsed.protocol !== "http:" && parsed.protocol !== "https:") {
+    throw new Error("Invalid RECOGNITION_API_URL protocol.");
+  }
+
+  return `${normalized}/recognise`;
+}
+
+async function forwardToRecognitionService(targetUrl, videoFile, safeExt) {
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), REMOTE_TIMEOUT_MS);
+
+  const forwardForm = new FormData();
+  const safeName =
+    typeof videoFile.name === "string" && videoFile.name.trim()
+      ? videoFile.name.trim()
+      : `upload${safeExt}`;
+  forwardForm.append("video", videoFile, safeName);
+
+  try {
+    const response = await fetch(targetUrl, {
+      method: "POST",
+      body: forwardForm,
+      signal: controller.signal,
+      cache: "no-store",
+    });
+
+    let data = null;
+    try {
+      data = await response.json();
+    } catch {
+      console.error(
+        `Remote recognition service returned non-JSON body (HTTP ${response.status}).`
+      );
+      return Response.json(
+        {
+          ok: false,
+          recognized: false,
+          message: UNRECOGNIZED_MESSAGE,
+          reason: "Recognition service returned an unreadable response.",
+        },
+        { status: 502 }
+      );
+    }
+
+    if (response.ok) {
+      // Preserve the exact FastAPI JSON structure expected by the frontend.
+      return Response.json(data, { status: 200 });
+    }
+
+    // Pass through safe user-facing fields only (never expose internal URLs/secrets).
+    console.error(
+      `Remote recognition service returned HTTP ${response.status}.`
+    );
+    const safeStatus =
+      response.status >= 400 && response.status < 600 ? response.status : 502;
+    return Response.json(
+      {
+        ok: false,
+        recognized: false,
+        message:
+          typeof data?.message === "string" && data.message.trim()
+            ? data.message
+            : UNRECOGNIZED_MESSAGE,
+        reason:
+          typeof data?.reason === "string" && data.reason.trim()
+            ? data.reason
+            : undefined,
+      },
+      { status: safeStatus }
+    );
+  } catch (err) {
+    if (err?.name === "AbortError") {
+      console.error("Remote recognition request timed out.");
+      return Response.json(
+        {
+          ok: false,
+          recognized: false,
+          message: UNRECOGNIZED_MESSAGE,
+          reason: "Recognition timed out. Please try a shorter video.",
+        },
+        { status: 504 }
+      );
+    }
+
+    console.error("Failed to reach remote recognition service:", err?.name || "Error");
+    return Response.json(
+      {
+        ok: false,
+        recognized: false,
+        message: "Recognition service is temporarily unavailable. Please try again in a moment.",
+      },
+      { status: 503 }
+    );
+  } finally {
+    clearTimeout(timer);
+  }
 }
 
 function runPythonInference(videoPath) {
@@ -59,7 +167,7 @@ function runPythonInference(videoPath) {
         child.kill();
         reject(new Error("Recognition timed out. Please try a shorter video."));
       }
-    }, PROCESS_TIMEOUT_MS);
+    }, LOCAL_TIMEOUT_MS);
 
     child.stdout.on("data", (chunk) => {
       stdoutChunks.push(Buffer.isBuffer(chunk) ? chunk : Buffer.from(chunk));
@@ -114,17 +222,6 @@ function runPythonInference(videoPath) {
 }
 
 export async function POST(request) {
-  if (!fs.existsSync(PYTHON_EXECUTABLE) || !fs.existsSync(PREDICT_SCRIPT)) {
-    return Response.json(
-      {
-        ok: false,
-        recognized: false,
-        message: "Recognition environment is not available on this server.",
-      },
-      { status: 500 }
-    );
-  }
-
   let formData;
   try {
     formData = await request.formData();
@@ -189,7 +286,38 @@ export async function POST(request) {
     );
   }
 
-  // Save temporarily inside the OS temp directory (outside dataset-source/ and public/)
+  // Remote FastAPI mode (used on Render when RECOGNITION_API_URL is configured)
+  let remoteUrl = null;
+  try {
+    remoteUrl = getRemoteRecogniseUrl();
+  } catch (err) {
+    console.error("Invalid recognition service configuration:", err?.message);
+    return Response.json(
+      {
+        ok: false,
+        recognized: false,
+        message: "Recognition service is not configured properly.",
+      },
+      { status: 500 }
+    );
+  }
+
+  if (remoteUrl) {
+    return forwardToRecognitionService(remoteUrl, videoFile, safeExt);
+  }
+
+  // Local Windows development fallback (when RECOGNITION_API_URL is not set)
+  if (!fs.existsSync(PYTHON_EXECUTABLE) || !fs.existsSync(PREDICT_SCRIPT)) {
+    return Response.json(
+      {
+        ok: false,
+        recognized: false,
+        message: "Recognition environment is not available on this server.",
+      },
+      { status: 500 }
+    );
+  }
+
   const tempFilename = `signbridge-${crypto.randomUUID()}${safeExt}`;
   const tempFilePath = path.join(os.tmpdir(), tempFilename);
 
@@ -204,13 +332,12 @@ export async function POST(request) {
       {
         ok: false,
         recognized: false,
-        message: "Unable to recognize this sign. Please try again.",
+        message: UNRECOGNIZED_MESSAGE,
         reason: err?.message || "Unexpected recognition error.",
       },
       { status: 500 }
     );
   } finally {
-    // Always remove the temporary video file, even on errors or timeouts.
     try {
       await fs.promises.unlink(tempFilePath);
     } catch {
