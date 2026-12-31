@@ -144,12 +144,9 @@ def extract_query_hand_and_pose(video_path):
                 if frame_index % TEMPORAL_STRIDE != 0:
                     continue
 
-                # Prefer actual container timestamp if valid and strictly increasing
-                pos_ms = cap.get(cv2.CAP_PROP_POS_MSEC)
-                if pos_ms is not None and np.isfinite(pos_ms) and pos_ms > last_timestamp_ms:
-                    timestamp_ms = int(round(pos_ms))
-                else:
-                    timestamp_ms = int(round((frame_index / fps) * 1000))
+                # Use deterministic frame-index timestamps matching extract_landmarks.py
+                # (avoids decoder-specific CAP_PROP_POS_MSEC differences between Windows & Linux)
+                timestamp_ms = int(round((frame_index / fps) * 1000))
                 if timestamp_ms <= last_timestamp_ms:
                     timestamp_ms = last_timestamp_ms + int(round((TEMPORAL_STRIDE / fps) * 1000))
                 last_timestamp_ms = timestamp_ms
@@ -248,8 +245,10 @@ def extract_query_hand_and_pose(video_path):
 def to_dtw_features(combined_arrays, already_strided=False):
     """Build baseline DTW feature dictionary from a combined_landmarks dict.
 
-    Preserves missing hands explicitly as NaN and fixes duplicate-handedness
-    frames in memory using the existing evaluate_dtw helper.
+    Preserves missing hands explicitly as NaN, fixes duplicate-handedness
+    frames in memory using the existing evaluate_dtw helper, and recomputes
+    wrist velocity on the strided frames so query and reference always share
+    the exact same time step (fixing the 40 ms vs 160 ms dt mismatch).
     """
     baseline_view = {
         "normalized_landmarks": combined_arrays["hand_normalized_landmarks"],
@@ -259,9 +258,10 @@ def to_dtw_features(combined_arrays, already_strided=False):
         "scale_valid": combined_arrays["hand_scale_valid"],
         "handedness_label": combined_arrays["handedness_label"],
     }
-    nlms, wrel, wvel, valid, _, _ = resolve_duplicate_handedness_in_memory(
+    nlms, wrel, _, valid, _, _ = resolve_duplicate_handedness_in_memory(
         baseline_view
     )
+    ts_all = combined_arrays["timestamps_ms"].astype(np.int64)
 
     if already_strided:
         idx = np.arange(nlms.shape[0])
@@ -270,8 +270,20 @@ def to_dtw_features(combined_arrays, already_strided=False):
 
     shape = nlms[idx].reshape(len(idx), 2, 63).astype(np.float32)
     pos = wrel[idx].astype(np.float32)
-    vel = wvel[idx].astype(np.float32)
+    ts = ts_all[idx]
     hand_valid = valid[idx].astype(bool)
+
+    # Recompute velocity identically across the sampled frames (never zero-fill gaps)
+    vel = np.full_like(pos, np.nan)
+    for t in range(1, len(idx)):
+        dt_sec = (ts[t] - ts[t - 1]) / 1000.0
+        if dt_sec <= 0:
+            continue
+        inv_dt = np.float32(1.0 / dt_sec)
+        for s in range(2):
+            if hand_valid[t, s] and hand_valid[t - 1, s]:
+                vel[t, s] = (pos[t, s] - pos[t - 1, s]) * inv_dt
+
     vel_valid = hand_valid & np.isfinite(vel).all(axis=-1)
 
     shape[~hand_valid] = np.nan

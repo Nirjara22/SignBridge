@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import styles from "./IslToTextWorkspace.module.css";
 
 const DEFAULT_IDLE_MESSAGE =
-  "Upload an MP4 video or record a signing clip, then click Recognise Sign to run experimental DTW matching against 73 front-facing reference sentences.";
+  "Upload or record a front-facing MP4/WebM signing video, then click Recognise Sign to match against the 73 front-facing reference sentences. (Side-view recordings and the 5 side-only classes 4, 8, 43, 53, 64 are not supported.)";
 
 const UNRECOGNIZED_MESSAGE =
   "Unable to recognize this sign. Please try again.";
